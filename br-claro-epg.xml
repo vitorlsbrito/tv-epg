@@ -2415,11 +2415,8 @@
   <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="cultura.claro.br">
     <title lang="pt">Pelos Rios: Amazônia</title>
   </programme>
-  <programme start="20261129170000 -0300" stop="20261129171500 -0300" channel="cultura.claro.br">
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="cultura.claro.br">
     <title lang="pt">Planeta Terra</title>
-  </programme>
-  <programme start="20261129171500 -0300" stop="20261129180000 -0300" channel="cultura.claro.br">
-    <title lang="pt">Osmar, a Primeira Fatia do Pão de Forma</title>
   </programme>
   <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="cultura.claro.br">
     <title lang="pt">Repórter Eco</title>
@@ -2620,13 +2617,13 @@
     <title lang="pt">Antimatéria</title>
   </programme>
   <programme start="20261130200000 -0300" stop="20261130210000 -0300" channel="cultura.claro.br">
-    <title lang="pt">Cartão Verde - Ao Vivo</title>
+    <title lang="pt">Cartão Verde</title>
   </programme>
   <programme start="20261130210000 -0300" stop="20261130220000 -0300" channel="cultura.claro.br">
     <title lang="pt">Jornal da Cultura</title>
   </programme>
   <programme start="20261130220000 -0300" stop="20261130233000 -0300" channel="cultura.claro.br">
-    <title lang="pt">Roda Viva</title>
+    <title lang="pt">Roda Viva - 40 Anos no Centro da História</title>
   </programme>
   <programme start="20261130233000 -0300" stop="20261201000000 -0300" channel="cultura.claro.br">
     <title lang="pt">Metrópolis</title>
@@ -2650,7 +2647,7 @@
     <title lang="pt">Globo Repórter</title>
   </programme>
   <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="globo_(eptv).claro.br">
-    <title lang="pt">Antena Paulista</title>
+    <title lang="pt">Espia Só</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129083500 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Auto Esporte</title>
@@ -2674,7 +2671,7 @@
     <title lang="pt">Bora Pro Jogo</title>
   </programme>
   <programme start="20261129154500 -0300" stop="20261129181000 -0300" channel="globo_(eptv).claro.br">
-    <title lang="pt">Coritiba x Flamengo - Ao Vivo</title>
+    <title lang="pt">Vitória x Santos - Ao Vivo</title>
   </programme>
   <programme start="20261129181000 -0300" stop="20261129203000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Domingão Com Huck</title>
@@ -2692,13 +2689,16 @@
     <title lang="pt">Comédia Na Madruga - Vai Que Cola I</title>
   </programme>
   <programme start="20261130032500 -0300" stop="20261130040000 -0300" channel="globo_(eptv).claro.br">
-    <title lang="pt">Comédia Na Madruga - Vai Que Cola II</title>
+    <title lang="pt">Terra da Gente</title>
   </programme>
   <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Hora Um</title>
   </programme>
-  <programme start="20261130060000 -0300" stop="20261130083000 -0300" channel="globo_(eptv).claro.br">
+  <programme start="20261130060000 -0300" stop="20261130073000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Bom Dia SP</title>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130083000 -0300" channel="globo_(eptv).claro.br">
+    <title lang="pt">Bom Dia Cidade</title>
   </programme>
   <programme start="20261130083000 -0300" stop="20261130093000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Bom Dia Brasil</title>
@@ -2721,8 +2721,11 @@
   <programme start="20261130144500 -0300" stop="20261130153000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Roque Santeiro</title>
   </programme>
-  <programme start="20261130153000 -0300" stop="20261130170000 -0300" channel="globo_(eptv).claro.br">
+  <programme start="20261130153000 -0300" stop="20261130165000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Sessão da Tarde: Flores de Aço</title>
+  </programme>
+  <programme start="20261130165000 -0300" stop="20261130170000 -0300" channel="globo_(eptv).claro.br">
+    <title lang="pt">Boletim EPTV Cidade</title>
   </programme>
   <programme start="20261130170000 -0300" stop="20261130174000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Vale a Pena Ver de Novo: A Dona do Pedaço</title>
@@ -2782,7 +2785,7 @@
     <title lang="pt">Record Teen - Todo Mundo Odeia o Chris</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="record.claro.br">
-    <title lang="pt">Cine Maior</title>
+    <title lang="pt">Cine Maior: Policial em Apuros</title>
   </programme>
   <programme start="20261129160000 -0300" stop="20261129183000 -0300" channel="record.claro.br">
     <title lang="pt">Acerte ou Caia</title>
@@ -3328,7 +3331,7 @@
     <title lang="pt">Documentário Edital</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129063000 -0300" channel="tv_camara.claro.br">
-    <title lang="pt">Reapresentação de Comissão</title>
+    <title lang="pt">Comissão de Segurança Pública e Combate ao Crime Organizado - Audiência Pública</title>
   </programme>
   <programme start="20261129063000 -0300" stop="20261129073000 -0300" channel="tv_camara.claro.br">
     <title lang="pt">Envelhecer</title>
@@ -3349,7 +3352,7 @@
     <title lang="pt">Fatos e Opiniões</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129130000 -0300" channel="tv_camara.claro.br">
-    <title lang="pt">Reapresentação de Comissão</title>
+    <title lang="pt">Comissão Externa Violência Sexual Infantojuvenil - Audiência pública</title>
   </programme>
   <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="tv_camara.claro.br">
     <title lang="pt">Bora Entender: PEC da Segurança Pública</title>
@@ -3840,23 +3843,26 @@
   <programme start="20261130233000 -0300" stop="20261201000000 -0300" channel="tv_justica.claro.br">
     <title lang="pt">Evento</title>
   </programme>
-  <programme start="20261129000600 -0300" stop="20261129010000 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129000000 -0300" stop="20261129010000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Contraplano</title>
   </programme>
-  <programme start="20261129010000 -0300" stop="20261129020000 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129010000 -0300" stop="20261129015800 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Estúdio A</title>
   </programme>
-  <programme start="20261129020000 -0300" stop="20261129025600 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129015800 -0300" stop="20261129025700 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: A Primeira Pedra</title>
+  </programme>
+  <programme start="20261129025700 -0300" stop="20261129035500 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: Santo e Jesus, Metalúrgicos</title>
+  </programme>
+  <programme start="20261129035500 -0300" stop="20261129045000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Senadoc: A Dupla Jornada</title>
   </programme>
-  <programme start="20261129025600 -0300" stop="20261129041600 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129045000 -0300" stop="20261129061000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Senadoc: Camocim</title>
   </programme>
-  <programme start="20261129041600 -0300" stop="20261129052900 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Armados</title>
-  </programme>
-  <programme start="20261129052900 -0300" stop="20261129070000 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Vidas Descartáveis</title>
+  <programme start="20261129061000 -0300" stop="20261129070000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: 1930 - Tempo de Revolução</title>
   </programme>
   <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Sankofa, A África Que Te Habita</title>
@@ -3910,7 +3916,7 @@
     <title lang="pt">Ecosenado</title>
   </programme>
   <programme start="20261129173000 -0300" stop="20261129180000 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Tela Brasil: Vestígios de Um Palácio - 50 Anos Sem o Monroe</title>
+    <title lang="pt">Tela Brasil: Além do Sonho</title>
   </programme>
   <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Concertos em Geral</title>
@@ -3922,34 +3928,40 @@
     <title lang="pt">Estúdio A</title>
   </programme>
   <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Tela Brasil: Uma Outra Independência - Ep. 2 - Outras Terras, Outras Gentes</title>
+    <title lang="pt">Tela Brasil: Vestígios de Um Palácio - 50 Anos Sem o Monroe</title>
   </programme>
-  <programme start="20261129210000 -0300" stop="20261129221500 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Armados</title>
-  </programme>
-  <programme start="20261129221500 -0300" stop="20261130000000 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Vidas Descartáveis</title>
-  </programme>
-  <programme start="20261130000000 -0300" stop="20261130005400 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Contraplano</title>
-  </programme>
-  <programme start="20261130005400 -0300" stop="20261130015400 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Estúdio A</title>
-  </programme>
-  <programme start="20261130015400 -0300" stop="20261130031300 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Vento na Fronteira</title>
-  </programme>
-  <programme start="20261130031300 -0300" stop="20261130044600 -0300" channel="tv_senado.claro.br">
-    <title lang="pt">Senadoc: Dedo na Ferida</title>
-  </programme>
-  <programme start="20261130044600 -0300" stop="20261130054100 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129210000 -0300" stop="20261129215400 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Senadoc: A Dupla Jornada</title>
   </programme>
-  <programme start="20261130054100 -0300" stop="20261130070000 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129215400 -0300" stop="20261129231200 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Senadoc: Camocim</title>
   </programme>
-  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="tv_senado.claro.br">
+  <programme start="20261129231200 -0300" stop="20261130000000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: 1930 - Tempo de Revolução</title>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130005500 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Contraplano</title>
+  </programme>
+  <programme start="20261130005500 -0300" stop="20261130014500 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Estúdio A</title>
+  </programme>
+  <programme start="20261130014500 -0300" stop="20261130025800 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: Armados</title>
+  </programme>
+  <programme start="20261130025800 -0300" stop="20261130043000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: Vidas Descartáveis</title>
+  </programme>
+  <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Tela Brasil: Vestígios de Um Palácio - 50 Anos Sem o Monroe</title>
+  </programme>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: A Primeira Pedra</title>
+  </programme>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Senadoc: Santo e Jesus, Metalúrgicos</title>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="tv_senado.claro.br">
+    <title lang="pt">Tela Brasil: Além do Sonho</title>
   </programme>
   <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="tv_senado.claro.br">
     <title lang="pt">Parlamento Brasil</title>
@@ -4587,13 +4599,10 @@
   <programme start="20261130024500 -0300" stop="20261130031500 -0300" channel="futura.claro.br">
     <title lang="pt">Pequenas Empresas &amp; Grandes Negócios</title>
   </programme>
-  <programme start="20261130031500 -0300" stop="20261130034500 -0300" channel="futura.claro.br">
+  <programme start="20261130031500 -0300" stop="20261130035500 -0300" channel="futura.claro.br">
     <title lang="pt">Somos Museus</title>
   </programme>
-  <programme start="20261130034500 -0300" stop="20261130040000 -0300" channel="futura.claro.br">
-    <title lang="pt">Desafio Nas Escolas</title>
-  </programme>
-  <programme start="20261130040000 -0300" stop="20261130043000 -0300" channel="futura.claro.br">
+  <programme start="20261130035500 -0300" stop="20261130043000 -0300" channel="futura.claro.br">
     <title lang="pt">Conexão</title>
   </programme>
   <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="futura.claro.br">
@@ -5229,7 +5238,7 @@
   <programme start="20261130225800 -0300" stop="20261130234600 -0300" channel="discovery_home_&amp;_health.claro.br">
     <title lang="pt">Pesadelo na Cozinha com Gordon Ramsay</title>
   </programme>
-  <programme start="20261130234600 -0300" stop="20261201060000 -0300" channel="discovery_home_&amp;_health.claro.br">
+  <programme start="20261130234600 -0300" stop="20261201003400 -0300" channel="discovery_home_&amp;_health.claro.br">
     <title lang="pt">O Sócio</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129004800 -0300" channel="multishow.claro.br">
@@ -6258,116 +6267,116 @@
   <programme start="20261130235700 -0300" stop="20261201003900 -0300" channel="food_network.claro.br">
     <title lang="pt">Desafio no Grill</title>
   </programme>
-  <programme start="20261129000000 -0300" stop="20261129010000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Aquecimento sportv - Fórmula 1 - Ao Vivo</title>
+  <programme start="20261129010000 -0300" stop="20261129020000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Acesso Total - Ippon - Ep. 4</title>
   </programme>
-  <programme start="20261129010000 -0300" stop="20261129030000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Programação sportv 3</title>
+  <programme start="20261129020000 -0300" stop="20261129025500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">VT - Argentina x Uruguai</title>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+  <programme start="20261129025500 -0300" stop="20261129035500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">VT - Argentina x Costa Rica</title>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129070000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - GP dos EUA</title>
+  <programme start="20261129035500 -0300" stop="20261129045500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - Classificação - GP do Catar</title>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129090000 -0300" channel="sportv_3.claro.br">
+  <programme start="20261129045500 -0300" stop="20261129055500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP do Catar</title>
+  </programme>
+  <programme start="20261129055500 -0300" stop="20261129075500 -0300" channel="sportv_3.claro.br">
     <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
   </programme>
-  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Brasil</title>
-  </programme>
-  <programme start="20261129100000 -0300" stop="20261129110500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Canadá</title>
-  </programme>
-  <programme start="20261129110500 -0300" stop="20261129112500 -0300" channel="sportv_3.claro.br">
+  <programme start="20261129075500 -0300" stop="20261129081500 -0300" channel="sportv_3.claro.br">
     <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
   </programme>
-  <programme start="20261129112500 -0300" stop="20261129115500 -0300" channel="sportv_3.claro.br">
+  <programme start="20261129081500 -0300" stop="20261129085000 -0300" channel="sportv_3.claro.br">
     <title lang="pt">Lendas Ayrton Senna</title>
   </programme>
-  <programme start="20261129115500 -0300" stop="20261129125000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Feminina - Tóquio, Japão</title>
+  <programme start="20261129085000 -0300" stop="20261129100500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 2 - Etapa do Catar - Ao Vivo</title>
   </programme>
-  <programme start="20261129125000 -0300" stop="20261129135000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Masculina - Tóquio, Japão</title>
+  <programme start="20261129100500 -0300" stop="20261129111000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP do Catar</title>
   </programme>
-  <programme start="20261129135000 -0300" stop="20261129163000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Programação sportv 3</title>
+  <programme start="20261129111000 -0300" stop="20261129121500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - Classificação - GP do Catar</title>
   </programme>
-  <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Momentos Olímpicos Inesquecíveis - Ásia Parte 2</title>
+  <programme start="20261129121500 -0300" stop="20261129123000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
   </programme>
-  <programme start="20261129170000 -0300" stop="20261129190000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
+  <programme start="20261129123000 -0300" stop="20261129150000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar - Ao Vivo</title>
   </programme>
-  <programme start="20261129190000 -0300" stop="20261129200500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Bahrein</title>
-  </programme>
-  <programme start="20261129200500 -0300" stop="20261129221000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Surfe - Melhores Momentos - Etapa de Saquarema</title>
-  </programme>
-  <programme start="20261129221000 -0300" stop="20261129223000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Heróis do Futuro: Ítalo Ferreira - Surfe</title>
-  </programme>
-  <programme start="20261129223000 -0300" stop="20261129233000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">WSL Replay 2026 - Inside Pro Surfing - Lexus Trestles Pro</title>
-  </programme>
-  <programme start="20261129233000 -0300" stop="20261130003000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Feminina - Tóquio, Japão</title>
-  </programme>
-  <programme start="20261130003000 -0300" stop="20261130014000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Programação sportv 3</title>
-  </programme>
-  <programme start="20261130014000 -0300" stop="20261130031000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Programação sportv 3</title>
-  </programme>
-  <programme start="20261130031000 -0300" stop="20261130041500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Masculina - Tóquio, Japão</title>
-  </programme>
-  <programme start="20261130041500 -0300" stop="20261130043500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Heróis do Futuro: Paulo André - Atletismo</title>
-  </programme>
-  <programme start="20261130043500 -0300" stop="20261130045500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Heróis do Futuro: Vitória Rosa - Atletismo</title>
-  </programme>
-  <programme start="20261130045500 -0300" stop="20261130070000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Diamond League - 11ª Etapa - Londres, Inglaterra</title>
-  </programme>
-  <programme start="20261130070000 -0300" stop="20261130090000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Diamond League - 12ª Etapa - Lausanne, Suiça</title>
-  </programme>
-  <programme start="20261130090000 -0300" stop="20261130110500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Diamond League - 13ª Etapa - Silésia, Polônia</title>
-  </programme>
-  <programme start="20261130110500 -0300" stop="20261130130000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Diamond League - 14ª Etapa - Zurique, Suiça</title>
-  </programme>
-  <programme start="20261130130000 -0300" stop="20261130150000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica</title>
-  </programme>
-  <programme start="20261130150000 -0300" stop="20261130170000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
-  </programme>
-  <programme start="20261130170000 -0300" stop="20261130190000 -0300" channel="sportv_3.claro.br">
+  <programme start="20261129150000 -0300" stop="20261129170000 -0300" channel="sportv_3.claro.br">
     <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
   </programme>
-  <programme start="20261130190000 -0300" stop="20261130200000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Canadá</title>
+  <programme start="20261129170000 -0300" stop="20261129173000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Lendas Ayrton Senna</title>
   </programme>
-  <programme start="20261130200000 -0300" stop="20261130205500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">WSL Replay 2026 - Philippines Pro</title>
+  <programme start="20261129173000 -0300" stop="20261129195000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
   </programme>
-  <programme start="20261130205500 -0300" stop="20261130215000 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">WSL Replay 2026 - Inside Pro Surfing - Lexus Trestles Pro</title>
+  <programme start="20261129195000 -0300" stop="20261129213000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Futebol de Areia: Vasco x Jocay Central - Ao Vivo</title>
   </programme>
-  <programme start="20261130215000 -0300" stop="20261130220500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Heróis do Futuro: Ítalo Ferreira - Surfe</title>
+  <programme start="20261129213000 -0300" stop="20261129222500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Finais Clássicas – Futebol Masculino Rio 2016</title>
   </programme>
-  <programme start="20261130220500 -0300" stop="20261130230500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Circuito Mundial De Surfe - Melhores Momentos - Episódio Especial Yago Dora e Luana Silva</title>
+  <programme start="20261129222500 -0300" stop="20261129225500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Baú do Esporte: Lendas</title>
   </programme>
-  <programme start="20261130230500 -0300" stop="20261201000500 -0300" channel="sportv_3.claro.br">
-    <title lang="pt">Circuito Mundial De Surfe - Melhores Momentos - Episódio Especial Yago Dora e Luana Silva</title>
+  <programme start="20261129225500 -0300" stop="20261129235500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
+  </programme>
+  <programme start="20261129235500 -0300" stop="20261130020000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130025500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Finais Clássicas – Tênis Masculino Rio 2016</title>
+  </programme>
+  <programme start="20261130025500 -0300" stop="20261130045500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+  </programme>
+  <programme start="20261130045500 -0300" stop="20261130073000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do México</title>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Lendas Ayrton Senna</title>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130094500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">VT - Futebol de Areia: Juventus-SC x Utrahuilca FC</title>
+  </programme>
+  <programme start="20261130094500 -0300" stop="20261130113000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Futebol de Areia: CA Argentino x Juventus-SC - Ao Vivo</title>
+  </programme>
+  <programme start="20261130113000 -0300" stop="20261130120000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Baú do Esporte: Lendas</title>
+  </programme>
+  <programme start="20261130120000 -0300" stop="20261130140000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+  </programme>
+  <programme start="20261130140000 -0300" stop="20261130154500 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">VT - Futebol de Areia: SP. Luqueño x América-RN</title>
+  </programme>
+  <programme start="20261130154500 -0300" stop="20261130173000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Futebol de Areia: A. Tito Drago x América-RN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130173000 -0300" stop="20261130183000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Finais Clássicas – Tênis Masculino Rio 2016</title>
+  </programme>
+  <programme start="20261130183000 -0300" stop="20261130193000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Mônaco</title>
+  </programme>
+  <programme start="20261130193000 -0300" stop="20261130203000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Catar</title>
+  </programme>
+  <programme start="20261130203000 -0300" stop="20261130223000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+  </programme>
+  <programme start="20261130223000 -0300" stop="20261130230000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Vitórias Para Sempre - Rubinho - Hockenheim 2000</title>
+  </programme>
+  <programme start="20261130230000 -0300" stop="20261201003000 -0300" channel="sportv_3.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129011000 -0300" channel="curta!.claro.br">
     <title lang="pt">Jazz</title>
@@ -9642,13 +9651,13 @@
   <programme start="20261130113000 -0300" stop="20261130133000 -0300" channel="record_news.claro.br">
     <title lang="pt">Hora News</title>
   </programme>
-  <programme start="20261130133000 -0300" stop="20261130153000 -0300" channel="record_news.claro.br">
+  <programme start="20261130133000 -0300" stop="20261130145000 -0300" channel="record_news.claro.br">
     <title lang="pt">Conexão Record News</title>
   </programme>
-  <programme start="20261130153000 -0300" stop="20261130161000 -0300" channel="record_news.claro.br">
-    <title lang="pt">Zapping</title>
+  <programme start="20261130145000 -0300" stop="20261130170000 -0300" channel="record_news.claro.br">
+    <title lang="pt">São Paulo x Fluminense - Ao Vivo</title>
   </programme>
-  <programme start="20261130161000 -0300" stop="20261130184500 -0300" channel="record_news.claro.br">
+  <programme start="20261130170000 -0300" stop="20261130184500 -0300" channel="record_news.claro.br">
     <title lang="pt">Link News</title>
   </programme>
   <programme start="20261130184500 -0300" stop="20261130190000 -0300" channel="record_news.claro.br">
@@ -9694,37 +9703,40 @@
     <title lang="pt">Sail GP</title>
   </programme>
   <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">The Golf Brasil</title>
+    <title lang="pt">Inside Sailing</title>
   </programme>
-  <programme start="20261129090000 -0300" stop="20261129091500 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Oléé</title>
-  </programme>
-  <programme start="20261129091500 -0300" stop="20261129111500 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Rostov x Krasnodar - Ao Vivo</title>
-  </programme>
-  <programme start="20261129111500 -0300" stop="20261129113000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Pré-Jogo - Ao Vivo</title>
-  </programme>
-  <programme start="20261129113000 -0300" stop="20261129133000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Krylya Sovetov x Dinamo Moscou - Ao Vivo</title>
-  </programme>
-  <programme start="20261129133000 -0300" stop="20261129153000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Turismo 1.4</title>
-  </programme>
-  <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Gearing Up</title>
-  </programme>
-  <programme start="20261129160000 -0300" stop="20261129174500 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Pro Tour STU Salvador: Finais Park Feminino e Masculino - Ao Vivo</title>
-  </programme>
-  <programme start="20261129174500 -0300" stop="20261129180000 -0300" channel="band_sports.claro.br">
+  <programme start="20261129090000 -0300" stop="20261129091000 -0300" channel="band_sports.claro.br">
     <title lang="pt">Vila Bandsports</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Esporte Agora - Ao Vivo</title>
+  <programme start="20261129091000 -0300" stop="20261129111500 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Rostov x Krasnodar - Ao Vivo</title>
   </programme>
-  <programme start="20261129190000 -0300" stop="20261129203000 -0300" channel="band_sports.claro.br">
+  <programme start="20261129111500 -0300" stop="20261129112500 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Pré-Jogo - Ao Vivo</title>
+  </programme>
+  <programme start="20261129112500 -0300" stop="20261129133000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Krylya Sovetov x Dinamo Moscou - Ao Vivo</title>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129141500 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Mundo PBR</title>
+  </programme>
+  <programme start="20261129141500 -0300" stop="20261129142000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Vila Bandsports</title>
+  </programme>
+  <programme start="20261129142000 -0300" stop="20261129163000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Pro Tour STU Salvador: Finais Park Feminino e Masculino - Ao Vivo</title>
+  </programme>
+  <programme start="20261129163000 -0300" stop="20261129174500 -0300" channel="band_sports.claro.br">
     <title lang="pt">Padel Pro League</title>
+  </programme>
+  <programme start="20261129174500 -0300" stop="20261129190000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Padel Pro League</title>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">The Golf Brasil</title>
+  </programme>
+  <programme start="20261129193000 -0300" stop="20261129203000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Fórum Sou do Esporte</title>
   </programme>
   <programme start="20261129203000 -0300" stop="20261129220000 -0300" channel="band_sports.claro.br">
     <title lang="pt">Tempo Técnico - Ao Vivo</title>
@@ -9732,17 +9744,17 @@
   <programme start="20261129220000 -0300" stop="20261129233000 -0300" channel="band_sports.claro.br">
     <title lang="pt">Encontro de Craques</title>
   </programme>
-  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">The Golf Brasil</title>
-  </programme>
-  <programme start="20261130000000 -0300" stop="20261130014500 -0300" channel="band_sports.claro.br">
+  <programme start="20261129233000 -0300" stop="20261130011500 -0300" channel="band_sports.claro.br">
     <title lang="pt">VT - Rostov x Krasnodar</title>
   </programme>
-  <programme start="20261130014500 -0300" stop="20261130030000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Turismo 1.4</title>
+  <programme start="20261130011500 -0300" stop="20261130021500 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Padel Pro League</title>
   </programme>
-  <programme start="20261130030000 -0300" stop="20261130033000 -0300" channel="band_sports.claro.br">
-    <title lang="pt">Gearing Up</title>
+  <programme start="20261130021500 -0300" stop="20261130031500 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Papo de Paddock</title>
+  </programme>
+  <programme start="20261130031500 -0300" stop="20261130033000 -0300" channel="band_sports.claro.br">
+    <title lang="pt">Vila Bandsports</title>
   </programme>
   <programme start="20261130033000 -0300" stop="20261130050000 -0300" channel="band_sports.claro.br">
     <title lang="pt">SFT Combat</title>
@@ -9981,11 +9993,14 @@
   <programme start="20261130233000 -0300" stop="20261201003000 -0300" channel="band_news.claro.br">
     <title lang="pt">Canal Livre</title>
   </programme>
-  <programme start="20261129003000 -0300" stop="20261129023000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">VT - Leeds x Coventry City</title>
+  <programme start="20261129000000 -0300" stop="20261129023000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
   </programme>
-  <programme start="20261129023000 -0300" stop="20261129033000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Bola da Vez</title>
+  <programme start="20261129023000 -0300" stop="20261129030000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129033000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261129033000 -0300" stop="20261129042000 -0300" channel="espn_4.claro.br">
     <title lang="pt">Moto 3</title>
@@ -10000,40 +10015,31 @@
     <title lang="pt">Moto 3: GP da Comunidade Valenciana - Ao Vivo</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129091500 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Moto 2: GP da Comunidade Valenciana - Ao Vivo</title>
+    <title lang="pt">MotoGP</title>
   </programme>
   <programme start="20261129091500 -0300" stop="20261129110000 -0300" channel="espn_4.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana - Ao Vivo</title>
   </programme>
-  <programme start="20261129110000 -0300" stop="20261129131000 -0300" channel="espn_4.claro.br">
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="espn_4.claro.br">
     <title lang="pt">Fulham x Bournemouth - Ao Vivo</title>
   </programme>
-  <programme start="20261129131000 -0300" stop="20261129133000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Momento ESPN</title>
+  <programme start="20261129130000 -0300" stop="20261129143000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Linha de Passe: Mesa-Redonda</title>
   </programme>
-  <programme start="20261129133000 -0300" stop="20261129150000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Nascar Brasil: Etapa de Brasília - Ao Vivo</title>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Sportscenter Abre o Jogo: NFL - Ao Vivo</title>
   </programme>
-  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="espn_4.claro.br">
+  <programme start="20261129150000 -0300" stop="20261129181500 -0300" channel="espn_4.claro.br">
     <title lang="pt">NFL Redzone - Ao Vivo</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="espn_4.claro.br">
+  <programme start="20261129181500 -0300" stop="20261129213000 -0300" channel="espn_4.claro.br">
     <title lang="pt">NFL Redzone - Ao Vivo</title>
   </programme>
-  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
+  <programme start="20261129213000 -0300" stop="20261129220000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
-  </programme>
-  <programme start="20261129190000 -0300" stop="20261129213000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
-  </programme>
-  <programme start="20261129213000 -0300" stop="20261129233000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">VT - Arsenal x Manchester City</title>
-  </programme>
-  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Inside Serie A</title>
+  <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="espn_4.claro.br">
+    <title lang="pt">VT - Everton x Liverpool</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="espn_4.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana</title>
@@ -10054,19 +10060,19 @@
     <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Bola da Vez</title>
+    <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
   <programme start="20261130080000 -0300" stop="20261130100000 -0300" channel="espn_4.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana</title>
   </programme>
-  <programme start="20261130100000 -0300" stop="20261130120000 -0300" channel="espn_4.claro.br">
+  <programme start="20261130100000 -0300" stop="20261130115500 -0300" channel="espn_4.claro.br">
     <title lang="pt">VT - Fortaleza x Criciúma</title>
   </programme>
-  <programme start="20261130120000 -0300" stop="20261130123000 -0300" channel="espn_4.claro.br">
+  <programme start="20261130115500 -0300" stop="20261130122500 -0300" channel="espn_4.claro.br">
     <title lang="pt">Inside Serie A</title>
   </programme>
-  <programme start="20261130123000 -0300" stop="20261130125500 -0300" channel="espn_4.claro.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
+  <programme start="20261130122500 -0300" stop="20261130125500 -0300" channel="espn_4.claro.br">
+    <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261130125500 -0300" stop="20261130145500 -0300" channel="espn_4.claro.br">
     <title lang="pt">Goztepe x Trabzonspor - Ao Vivo</title>
@@ -11373,41 +11379,149 @@
   <programme start="20261130233300 -0300" stop="20261201001600 -0300" channel="hgtv.claro.br">
     <title lang="pt">A Sonhada Casa do Lago - Renovação</title>
   </programme>
-  <programme start="20261129015500 -0300" stop="20261129055500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129003000 -0300" stop="20261129011500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
   </programme>
-  <programme start="20261129055500 -0300" stop="20261129095500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129011500 -0300" stop="20261129020000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Na Palma da Mari - Entre Mulheres</title>
   </programme>
-  <programme start="20261129095500 -0300" stop="20261129135500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129020000 -0300" stop="20261129024500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
   </programme>
-  <programme start="20261129135500 -0300" stop="20261129175500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129024500 -0300" stop="20261129034500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
   </programme>
-  <programme start="20261129175500 -0300" stop="20261129215500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129034500 -0300" stop="20261129050000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">WW: Edição Especial</title>
   </programme>
-  <programme start="20261129215500 -0300" stop="20261130015500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Prime Time</title>
   </programme>
-  <programme start="20261130015500 -0300" stop="20261130055500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129060000 -0300" stop="20261129093000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Newsroom</title>
   </programme>
-  <programme start="20261130055500 -0300" stop="20261130095500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129093000 -0300" stop="20261129110000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
   </programme>
-  <programme start="20261130095500 -0300" stop="20261130135500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - WW</title>
   </programme>
-  <programme start="20261130135500 -0300" stop="20261130175500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129120000 -0300" stop="20261129125700 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
   </programme>
-  <programme start="20261130175500 -0300" stop="20261130215500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129125700 -0300" stop="20261129130000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Talks</title>
   </programme>
-  <programme start="20261130215500 -0300" stop="20261201015500 -0300" channel="cnn_brasil.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129145700 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129145700 -0300" stop="20261129150000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Talks</title>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129154500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Resenha do Dinheiro</title>
+  </programme>
+  <programme start="20261129154500 -0300" stop="20261129155000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Boletim CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129155000 -0300" stop="20261129162000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Sinais Vitais - Dr. Kalil Entrevista</title>
+  </programme>
+  <programme start="20261129162000 -0300" stop="20261129171500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129171500 -0300" stop="20261129181500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Fora da Ordem</title>
+  </programme>
+  <programme start="20261129181500 -0300" stop="20261129191500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129191500 -0300" stop="20261129200000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129204500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Prime Time - Ao Vivo</title>
+  </programme>
+  <programme start="20261129204500 -0300" stop="20261129211500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">É Negócio</title>
+  </programme>
+  <programme start="20261129211500 -0300" stop="20261129220000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129231500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">WW: Edição Especial - Ao Vivo</title>
+  </programme>
+  <programme start="20261129231500 -0300" stop="20261130000000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130004500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Prime Time</title>
+  </programme>
+  <programme start="20261130004500 -0300" stop="20261130014500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Fora da Ordem</title>
+  </programme>
+  <programme start="20261130014500 -0300" stop="20261130021500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">É Negócio</title>
+  </programme>
+  <programme start="20261130021500 -0300" stop="20261130030000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
+  </programme>
+  <programme start="20261130030000 -0300" stop="20261130040000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
+  </programme>
+  <programme start="20261130040000 -0300" stop="20261130051200 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">WW: Edição Especial</title>
+  </programme>
+  <programme start="20261130051200 -0300" stop="20261130055500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Prime Time</title>
+  </programme>
+  <programme start="20261130055500 -0300" stop="20261130060000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agro News - Ao Vivo</title>
+  </programme>
+  <programme start="20261130060000 -0300" stop="20261130085500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Novo Dia - Ao Vivo</title>
+  </programme>
+  <programme start="20261130085500 -0300" stop="20261130090000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130090000 -0300" stop="20261130115500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Live CNN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130115500 -0300" stop="20261130120000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130120000 -0300" stop="20261130145500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Bastidores CNN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130145500 -0300" stop="20261130150000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130150000 -0300" stop="20261130175000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN 360º - Ao Vivo</title>
+  </programme>
+  <programme start="20261130175000 -0300" stop="20261130180000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130180000 -0300" stop="20261130195500 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">Hora H - Ao Vivo</title>
+  </programme>
+  <programme start="20261130195500 -0300" stop="20261130200000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Agro News</title>
+  </programme>
+  <programme start="20261130200000 -0300" stop="20261130220000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">CNN Prime Time - Ao Vivo</title>
+  </programme>
+  <programme start="20261130220000 -0300" stop="20261130230000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">WW - Ao Vivo</title>
+  </programme>
+  <programme start="20261130230000 -0300" stop="20261130233000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">O Grande Debate</title>
+  </programme>
+  <programme start="20261130233000 -0300" stop="20261201000000 -0300" channel="cnn_brasil.claro.br">
+    <title lang="pt">É Negócio</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129000200 -0300" channel="gloobinho.claro.br">
     <title lang="pt">Little Angel</title>
@@ -19965,161 +20079,152 @@
   <programme start="20261130223500 -0300" stop="20261201001000 -0300" channel="studio_universal.claro.br">
     <title lang="pt">Destino: Natal</title>
   </programme>
-  <programme start="20261129005300 -0300" stop="20261129013500 -0300" channel="space.claro.br">
+  <programme start="20261129011500 -0300" stop="20261129020000 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129013500 -0300" stop="20261129021900 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129021900 -0300" stop="20261129030100 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129030100 -0300" stop="20261129034400 -0300" channel="space.claro.br">
+  <programme start="20261129020000 -0300" stop="20261129024300 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129034400 -0300" stop="20261129042700 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261129042700 -0300" stop="20261129051000 -0300" channel="space.claro.br">
+  <programme start="20261129024300 -0300" stop="20261129032700 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129051000 -0300" stop="20261129053300 -0300" channel="space.claro.br">
+  <programme start="20261129032700 -0300" stop="20261129041100 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129041100 -0300" stop="20261129045400 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129045400 -0300" stop="20261129053500 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129053500 -0300" stop="20261129061400 -0300" channel="space.claro.br">
     <title lang="pt">Olhos Da Lei</title>
   </programme>
-  <programme start="20261129053300 -0300" stop="20261129060000 -0300" channel="space.claro.br">
+  <programme start="20261129061400 -0300" stop="20261129065800 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129065800 -0300" stop="20261129074400 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129074400 -0300" stop="20261129082700 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129082700 -0300" stop="20261129091400 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129091400 -0300" stop="20261129095900 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129095900 -0300" stop="20261129104900 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129104900 -0300" stop="20261129113500 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129113500 -0300" stop="20261129122100 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129122100 -0300" stop="20261129130600 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129130600 -0300" stop="20261129145200 -0300" channel="space.claro.br">
+    <title lang="pt">Vencer ou Morrer</title>
+  </programme>
+  <programme start="20261129145200 -0300" stop="20261129172000 -0300" channel="space.claro.br">
+    <title lang="pt">Assassinos</title>
+  </programme>
+  <programme start="20261129172000 -0300" stop="20261129190900 -0300" channel="space.claro.br">
+    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
+  </programme>
+  <programme start="20261129190900 -0300" stop="20261129205300 -0300" channel="space.claro.br">
+    <title lang="pt">Stallone Cobra</title>
+  </programme>
+  <programme start="20261129205300 -0300" stop="20261129230000 -0300" channel="space.claro.br">
+    <title lang="pt">O Demolidor</title>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130011800 -0300" channel="space.claro.br">
+    <title lang="pt">Possuídos</title>
+  </programme>
+  <programme start="20261130011800 -0300" stop="20261130020000 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130024300 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130024300 -0300" stop="20261130032500 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130032500 -0300" stop="20261130040700 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130040700 -0300" stop="20261130045100 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130045100 -0300" stop="20261130053300 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130053300 -0300" stop="20261130060000 -0300" channel="space.claro.br">
     <title lang="pt">Olhos Da Lei</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129061800 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261129061800 -0300" stop="20261129063200 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261129063200 -0300" stop="20261129065700 -0300" channel="space.claro.br">
-    <title lang="pt">Olhos Da Lei</title>
-  </programme>
-  <programme start="20261129065700 -0300" stop="20261129074100 -0300" channel="space.claro.br">
+  <programme start="20261130060000 -0300" stop="20261130063900 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129074100 -0300" stop="20261129082400 -0300" channel="space.claro.br">
+  <programme start="20261130063900 -0300" stop="20261130072700 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129082400 -0300" stop="20261129091000 -0300" channel="space.claro.br">
+  <programme start="20261130072700 -0300" stop="20261130081200 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129091000 -0300" stop="20261129095700 -0300" channel="space.claro.br">
+  <programme start="20261130081200 -0300" stop="20261130103400 -0300" channel="space.claro.br">
+    <title lang="pt">Assassinos</title>
+  </programme>
+  <programme start="20261130103400 -0300" stop="20261130122400 -0300" channel="space.claro.br">
+    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
+  </programme>
+  <programme start="20261130122400 -0300" stop="20261130142500 -0300" channel="space.claro.br">
+    <title lang="pt">O Demolidor</title>
+  </programme>
+  <programme start="20261130142500 -0300" stop="20261130151000 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
+  </programme>
+  <programme start="20261130151000 -0300" stop="20261130155700 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
+  </programme>
+  <programme start="20261130155700 -0300" stop="20261130163900 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130163900 -0300" stop="20261130172800 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129095700 -0300" stop="20261129104200 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129104200 -0300" stop="20261129114900 -0300" channel="space.claro.br">
+  <programme start="20261130172800 -0300" stop="20261130181200 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129114900 -0300" stop="20261129123400 -0300" channel="space.claro.br">
+  <programme start="20261130181200 -0300" stop="20261130185900 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129123400 -0300" stop="20261129143100 -0300" channel="space.claro.br">
-    <title lang="pt">Mortal Kombat</title>
+  <programme start="20261130185900 -0300" stop="20261130194800 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129143100 -0300" stop="20261129163300 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera</title>
+  <programme start="20261130194800 -0300" stop="20261130203300 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129163300 -0300" stop="20261129184000 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 2</title>
-  </programme>
-  <programme start="20261129184000 -0300" stop="20261129204300 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 3</title>
-  </programme>
-  <programme start="20261129204300 -0300" stop="20261129230000 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 4</title>
-  </programme>
-  <programme start="20261129230000 -0300" stop="20261130013100 -0300" channel="space.claro.br">
-    <title lang="pt">Furiosa: Uma Saga Mad Max</title>
-  </programme>
-  <programme start="20261130013100 -0300" stop="20261130021200 -0300" channel="space.claro.br">
+  <programme start="20261130203300 -0300" stop="20261130212200 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261130021200 -0300" stop="20261130025600 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130025600 -0300" stop="20261130033700 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130033700 -0300" stop="20261130042100 -0300" channel="space.claro.br">
+  <programme start="20261130212200 -0300" stop="20261130220900 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261130042100 -0300" stop="20261130052600 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130052600 -0300" stop="20261130053800 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130053800 -0300" stop="20261130055100 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130055100 -0300" stop="20261130060000 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130060000 -0300" stop="20261130060900 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130060900 -0300" stop="20261130062100 -0300" channel="space.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130062100 -0300" stop="20261130070700 -0300" channel="space.claro.br">
+  <programme start="20261130220900 -0300" stop="20261130230000 -0300" channel="space.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261130070700 -0300" stop="20261130075200 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130075200 -0300" stop="20261130083700 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130083700 -0300" stop="20261130092300 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130092300 -0300" stop="20261130100600 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130100600 -0300" stop="20261130105000 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130105000 -0300" stop="20261130113500 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130113500 -0300" stop="20261130121900 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130121900 -0300" stop="20261130130400 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130130400 -0300" stop="20261130135100 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130135100 -0300" stop="20261130143800 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130143800 -0300" stop="20261130163900 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera</title>
-  </programme>
-  <programme start="20261130163900 -0300" stop="20261130184100 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 2</title>
-  </programme>
-  <programme start="20261130184100 -0300" stop="20261130204300 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 3</title>
-  </programme>
-  <programme start="20261130204300 -0300" stop="20261130230000 -0300" channel="space.claro.br">
-    <title lang="pt">Máquina Mortífera 4</title>
-  </programme>
-  <programme start="20261130230000 -0300" stop="20261130232500 -0300" channel="space.claro.br">
+  <programme start="20261130230000 -0300" stop="20261130232700 -0300" channel="space.claro.br">
     <title lang="pt">Operação Fronteira Brasil</title>
   </programme>
-  <programme start="20261130232500 -0300" stop="20261130235100 -0300" channel="space.claro.br">
+  <programme start="20261130232700 -0300" stop="20261130235500 -0300" channel="space.claro.br">
     <title lang="pt">Operação Fronteira Brasil</title>
   </programme>
-  <programme start="20261130235100 -0300" stop="20261201003500 -0300" channel="space.claro.br">
-    <title lang="pt">C.S.I</title>
+  <programme start="20261130235500 -0300" stop="20261201004000 -0300" channel="space.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
   </programme>
   <programme start="20261129011500 -0300" stop="20261129031000 -0300" channel="telecine_fun.claro.br">
     <title lang="pt">Uma Ladra Sem Limites</title>
@@ -20211,17 +20316,17 @@
   <programme start="20261130233500 -0300" stop="20261201011000 -0300" channel="telecine_fun.claro.br">
     <title lang="pt">Shrek Para Sempre</title>
   </programme>
-  <programme start="20261129004200 -0300" stop="20261129030900 -0300" channel="cinemax.claro.br">
+  <programme start="20261129003700 -0300" stop="20261129030200 -0300" channel="cinemax.claro.br">
     <title lang="pt">Batman - O Cavaleiro das Trevas</title>
   </programme>
-  <programme start="20261129030900 -0300" stop="20261129045800 -0300" channel="cinemax.claro.br">
+  <programme start="20261129030200 -0300" stop="20261129045000 -0300" channel="cinemax.claro.br">
     <title lang="pt">A Hora Do Vampiro</title>
   </programme>
-  <programme start="20261129045800 -0300" stop="20261129060000 -0300" channel="cinemax.claro.br">
-    <title lang="pt">HBO Movies</title>
+  <programme start="20261129045000 -0300" stop="20261129052900 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Tour do Dopping</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129064900 -0300" channel="cinemax.claro.br">
-    <title lang="pt">HBO Movies</title>
+  <programme start="20261129052900 -0300" stop="20261129064900 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One on One</title>
   </programme>
   <programme start="20261129064900 -0300" stop="20261129082900 -0300" channel="cinemax.claro.br">
     <title lang="pt">Rocket Science</title>
@@ -21622,7 +21727,7 @@
     <title lang="pt">Quem sou Eu?</title>
   </programme>
   <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="rede_vida.claro.br">
-    <title lang="pt">Kerigma</title>
+    <title lang="pt">Reportagem Que Não Para Na TV</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130010000 -0300" channel="rede_vida.claro.br">
     <title lang="pt">Conta Comigo</title>
@@ -21645,14 +21750,11 @@
   <programme start="20261130034000 -0300" stop="20261130035000 -0300" channel="rede_vida.claro.br">
     <title lang="pt">Terço Bizantino</title>
   </programme>
-  <programme start="20261130035000 -0300" stop="20261130045000 -0300" channel="rede_vida.claro.br">
-    <title lang="pt">Conta Comigo</title>
+  <programme start="20261130035000 -0300" stop="20261130040000 -0300" channel="rede_vida.claro.br">
+    <title lang="pt">O Pão Nosso</title>
   </programme>
-  <programme start="20261130045000 -0300" stop="20261130050000 -0300" channel="rede_vida.claro.br">
-    <title lang="pt">Meditação da Palavra Com Frei Gilson</title>
-  </programme>
-  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="rede_vida.claro.br">
-    <title lang="pt">Juntos com São Miguel</title>
+  <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="rede_vida.claro.br">
+    <title lang="pt">Santo Rosário Com Frei Gilson</title>
   </programme>
   <programme start="20261130060000 -0300" stop="20261130063500 -0300" channel="rede_vida.claro.br">
     <title lang="pt">Terço de Nossa Senhora</title>
@@ -21729,11 +21831,8 @@
   <programme start="20261130180000 -0300" stop="20261130183000 -0300" channel="rede_vida.claro.br">
     <title lang="pt">O Santo Terço</title>
   </programme>
-  <programme start="20261130183000 -0300" stop="20261130185500 -0300" channel="rede_vida.claro.br">
+  <programme start="20261130183000 -0300" stop="20261130190000 -0300" channel="rede_vida.claro.br">
     <title lang="pt">JCTV</title>
-  </programme>
-  <programme start="20261130185500 -0300" stop="20261130190000 -0300" channel="rede_vida.claro.br">
-    <title lang="pt">Palavra do Bispo</title>
   </programme>
   <programme start="20261130190000 -0300" stop="20261130195500 -0300" channel="rede_vida.claro.br">
     <title lang="pt">Missa do Santuário da Vida</title>
@@ -21979,13 +22078,13 @@
     <title lang="pt">Central de Negócios</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129140000 -0300" channel="terra_viva.claro.br">
-    <title lang="pt">Leilão Virtual</title>
+    <title lang="pt">Leilão Virtual Criadores de Colíder</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129180000 -0300" channel="terra_viva.claro.br">
-    <title lang="pt">Leilão Virtual</title>
+    <title lang="pt">Leilão Virtual EB Corte Vale do Araguaia</title>
   </programme>
   <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="terra_viva.claro.br">
-    <title lang="pt">Leilão Virtual</title>
+    <title lang="pt">Leilão Virtual EB Corte Vale do Araguaia</title>
   </programme>
   <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="terra_viva.claro.br">
     <title lang="pt">Coração de Pescador</title>
@@ -23790,11 +23889,17 @@
   <programme start="20261129023500 -0300" stop="20261129030000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Gretel's Magical Oven</title>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129033000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Nhk Career Seminar For Job Seekers</title>
+  <programme start="20261129030000 -0300" stop="20261129042000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Grand Sumo Treasures</title>
   </programme>
-  <programme start="20261129033000 -0300" stop="20261129060000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Grand Sumo Tournament</title>
+  <programme start="20261129042000 -0300" stop="20261129052000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Return The Wild Animals To Their Home</title>
+  </programme>
+  <programme start="20261129052000 -0300" stop="20261129053000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Life Force</title>
+  </programme>
+  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">With Father</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129060500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News</title>
@@ -23802,8 +23907,11 @@
   <programme start="20261129060500 -0300" stop="20261129064300 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">The Visualization Entertainment: Go! Kaneo-kun</title>
   </programme>
-  <programme start="20261129064300 -0300" stop="20261129065800 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Nosy's Inspiring Atelier</title>
+  <programme start="20261129064300 -0300" stop="20261129065300 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Mini Program</title>
+  </programme>
+  <programme start="20261129065300 -0300" stop="20261129065800 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Natural Grandeur of the East</title>
   </programme>
   <programme start="20261129065800 -0300" stop="20261129070000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
@@ -23824,13 +23932,13 @@
     <title lang="pt">News &amp; Weather</title>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129094900 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">The World On The Edge</title>
+    <title lang="pt">NHK Special</title>
   </programme>
   <programme start="20261129094900 -0300" stop="20261129095000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
   </programme>
   <programme start="20261129095000 -0300" stop="20261129104000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Our Scandals And My Public Image</title>
+    <title lang="pt">Premium Drama</title>
   </programme>
   <programme start="20261129104000 -0300" stop="20261129104500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News &amp; Weather</title>
@@ -23853,23 +23961,29 @@
   <programme start="20261129132500 -0300" stop="20261129133000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Songs for Everyone</title>
   </programme>
-  <programme start="20261129133000 -0300" stop="20261129150000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Relaxing Life On Remote Islands</title>
+  <programme start="20261129133000 -0300" stop="20261129144800 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Grand Sumo Treasures</title>
+  </programme>
+  <programme start="20261129144800 -0300" stop="20261129145000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Mini Program</title>
+  </programme>
+  <programme start="20261129145000 -0300" stop="20261129150000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">100 Beautiful Mountains of Japan Mini</title>
   </programme>
   <programme start="20261129150000 -0300" stop="20261129153000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">What The Villains Have To Say</title>
+    <title lang="pt">Ninja Art Of Heart, Popomaru!</title>
   </programme>
   <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Science Zero</title>
   </programme>
   <programme start="20261129160000 -0300" stop="20261129163000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Fish Masters</title>
+    <title lang="pt">Welcome To Special Zoo Tour</title>
   </programme>
-  <programme start="20261129163000 -0300" stop="20261129163500 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261129163000 -0300" stop="20261129165700 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Puppy Comes Home!</title>
+  </programme>
+  <programme start="20261129165700 -0300" stop="20261129170000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
-  </programme>
-  <programme start="20261129163500 -0300" stop="20261129170000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Grand Sumo Tournament</title>
   </programme>
   <programme start="20261129170000 -0300" stop="20261129174500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Historical Drama Brothers In Arms</title>
@@ -23883,44 +23997,17 @@
   <programme start="20261129175500 -0300" stop="20261129180000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129181000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">News</title>
-  </programme>
-  <programme start="20261129181000 -0300" stop="20261129183900 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">With Mother</title>
-  </programme>
-  <programme start="20261129183900 -0300" stop="20261129184300 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Mini Program</title>
-  </programme>
-  <programme start="20261129184300 -0300" stop="20261129185300 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Natural Grandeur of the East</title>
-  </programme>
-  <programme start="20261129185300 -0300" stop="20261129190000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">News &amp; Weather</title>
-  </programme>
-  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News: Good Morning Japan</title>
   </programme>
-  <programme start="20261129193000 -0300" stop="20261129195300 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">The Business Keyhole</title>
-  </programme>
-  <programme start="20261129195300 -0300" stop="20261129195500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Mini Program</title>
-  </programme>
-  <programme start="20261129195500 -0300" stop="20261129200000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Weather</title>
+  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">News: Good Morning Japan</title>
   </programme>
   <programme start="20261129200000 -0300" stop="20261129201500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Drama Serial Blossom</title>
   </programme>
-  <programme start="20261129201500 -0300" stop="20261129214400 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Relaxing Life On Remote Islands</title>
-  </programme>
-  <programme start="20261129214400 -0300" stop="20261129214900 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Natural Grandeur of the East</title>
-  </programme>
-  <programme start="20261129214900 -0300" stop="20261129215400 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Mini Program</title>
+  <programme start="20261129201500 -0300" stop="20261129215400 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Asaichi</title>
   </programme>
   <programme start="20261129215400 -0300" stop="20261129215500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
@@ -23931,10 +24018,10 @@
   <programme start="20261129220000 -0300" stop="20261129220500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News &amp; Weather</title>
   </programme>
-  <programme start="20261129220500 -0300" stop="20261129224900 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Rokkaku Seiji's Nomitetsu Railroad Trip</title>
+  <programme start="20261129220500 -0300" stop="20261129224800 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Natsui Itsuki's Haiku Trip!</title>
   </programme>
-  <programme start="20261129224900 -0300" stop="20261129225100 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261129224800 -0300" stop="20261129225100 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Mini Program</title>
   </programme>
   <programme start="20261129225100 -0300" stop="20261129230500 -0300" channel="nhk_world_premium.claro.br">
@@ -23949,11 +24036,14 @@
   <programme start="20261129235500 -0300" stop="20261130000000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
   </programme>
-  <programme start="20261130000000 -0300" stop="20261130001500 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261130000000 -0300" stop="20261130002000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News</title>
   </programme>
-  <programme start="20261130001500 -0300" stop="20261130003000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Ramen Japan</title>
+  <programme start="20261130002000 -0300" stop="20261130002800 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Information Worth Knowing From The News Commentator Bureau</title>
+  </programme>
+  <programme start="20261130002800 -0300" stop="20261130003000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Mini Program</title>
   </programme>
   <programme start="20261130003000 -0300" stop="20261130004500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Hiyokko Highlights</title>
@@ -23962,28 +24052,28 @@
     <title lang="pt">Drama Serial Blossom</title>
   </programme>
   <programme start="20261130010000 -0300" stop="20261130010500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">News &amp; Weather</title>
+    <title lang="pt">News</title>
   </programme>
-  <programme start="20261130010500 -0300" stop="20261130015000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Songs of Our Generation</title>
+  <programme start="20261130010500 -0300" stop="20261130025000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">News Around Japan</title>
   </programme>
-  <programme start="20261130015000 -0300" stop="20261130015500 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261130025000 -0300" stop="20261130025500 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">World Weather</title>
+  </programme>
+  <programme start="20261130025500 -0300" stop="20261130030000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Music Album</title>
   </programme>
-  <programme start="20261130015500 -0300" stop="20261130020000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">The Great Nature</title>
+  <programme start="20261130030000 -0300" stop="20261130031000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">News &amp; Weather</title>
   </programme>
-  <programme start="20261130020000 -0300" stop="20261130040000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Kanto University Rugby League</title>
+  <programme start="20261130031000 -0300" stop="20261130035500 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Songs of Our Generation</title>
   </programme>
-  <programme start="20261130040000 -0300" stop="20261130041000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Train Driver's Cab View Mini</title>
-  </programme>
-  <programme start="20261130041000 -0300" stop="20261130044000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">The Great Nature</title>
+  <programme start="20261130035500 -0300" stop="20261130044000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">The Fountain of Ancient Wisdom</title>
   </programme>
   <programme start="20261130044000 -0300" stop="20261130051000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Actor Koyuki And The Fermenting Master, Grandma In Aomori</title>
+    <title lang="pt">Asaichi On Etv</title>
   </programme>
   <programme start="20261130051000 -0300" stop="20261130052000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Fun with Japanese</title>
@@ -23997,11 +24087,8 @@
   <programme start="20261130055900 -0300" stop="20261130060000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">1-minute Anime: Songs For Sdgs</title>
   </programme>
-  <programme start="20261130060000 -0300" stop="20261130060500 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261130060000 -0300" stop="20261130061000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News</title>
-  </programme>
-  <programme start="20261130060500 -0300" stop="20261130061000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">We Love Fluffy Animals</title>
   </programme>
   <programme start="20261130061000 -0300" stop="20261130062500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Kid's Discovery</title>
@@ -24015,26 +24102,20 @@
   <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">NHK News 7</title>
   </programme>
-  <programme start="20261130073000 -0300" stop="20261130081500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Win The Regular Program Slot</title>
+  <programme start="20261130073000 -0300" stop="20261130075700 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Today's Close-up</title>
   </programme>
-  <programme start="20261130081500 -0300" stop="20261130084500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Ichibanmori: The People Behind Japan's Best</title>
+  <programme start="20261130075700 -0300" stop="20261130084300 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Tsurube's Salute to Families</title>
   </programme>
-  <programme start="20261130084500 -0300" stop="20261130085500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Natural Grandeur of the East</title>
+  <programme start="20261130084300 -0300" stop="20261130084500 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">World Weather</title>
   </programme>
-  <programme start="20261130085500 -0300" stop="20261130090000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">News &amp; Weather</title>
+  <programme start="20261130084500 -0300" stop="20261130090000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">NHK News 845</title>
   </programme>
-  <programme start="20261130090000 -0300" stop="20261130093000 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261130090000 -0300" stop="20261130100000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News Watch 9</title>
-  </programme>
-  <programme start="20261130093000 -0300" stop="20261130095700 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Puppy Comes Home!</title>
-  </programme>
-  <programme start="20261130095700 -0300" stop="20261130100000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Mini Program</title>
   </programme>
   <programme start="20261130100000 -0300" stop="20261130104500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">The Fountain of Ancient Wisdom</title>
@@ -24045,14 +24126,14 @@
   <programme start="20261130110000 -0300" stop="20261130113000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Late Night Show With Nitty And Gritty</title>
   </programme>
-  <programme start="20261130113000 -0300" stop="20261130113500 -0300" channel="nhk_world_premium.claro.br">
+  <programme start="20261130113000 -0300" stop="20261130114000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">News Commentary</title>
+  </programme>
+  <programme start="20261130114000 -0300" stop="20261130114500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">News &amp; Weather</title>
   </programme>
-  <programme start="20261130113500 -0300" stop="20261130114500 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Mini Program</title>
-  </programme>
   <programme start="20261130114500 -0300" stop="20261130122900 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Natsui Itsuki's Haiku Trip!</title>
+    <title lang="pt">International News Report</title>
   </programme>
   <programme start="20261130122900 -0300" stop="20261130123000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">World Weather</title>
@@ -24091,16 +24172,19 @@
     <title lang="pt">With Mother</title>
   </programme>
   <programme start="20261130152500 -0300" stop="20261130153000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Giant Trees In Japan</title>
+    <title lang="pt">Mini Program</title>
   </programme>
   <programme start="20261130153000 -0300" stop="20261130154500 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Drama Serial Blossom</title>
   </programme>
-  <programme start="20261130154500 -0300" stop="20261130163000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Win The Regular Program Slot</title>
+  <programme start="20261130154500 -0300" stop="20261130161200 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Today's Close-up</title>
   </programme>
-  <programme start="20261130163000 -0300" stop="20261130170000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Ichibanmori: The People Behind Japan's Best</title>
+  <programme start="20261130161200 -0300" stop="20261130161500 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">World Weather</title>
+  </programme>
+  <programme start="20261130161500 -0300" stop="20261130170000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Tsurube's Salute to Families</title>
   </programme>
   <programme start="20261130170000 -0300" stop="20261130171000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">TV Exercise</title>
@@ -24139,10 +24223,13 @@
     <title lang="pt">News &amp; Weather</title>
   </programme>
   <programme start="20261130220500 -0300" stop="20261130225000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Win The Regular Program Slot</title>
+    <title lang="pt">Tsurube's Salute to Families</title>
   </programme>
-  <programme start="20261130225000 -0300" stop="20261130232000 -0300" channel="nhk_world_premium.claro.br">
-    <title lang="pt">Ichibanmori: The People Behind Japan's Best</title>
+  <programme start="20261130225000 -0300" stop="20261130231700 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Today's Close-up</title>
+  </programme>
+  <programme start="20261130231700 -0300" stop="20261130232000 -0300" channel="nhk_world_premium.claro.br">
+    <title lang="pt">Mini Program</title>
   </programme>
   <programme start="20261130232000 -0300" stop="20261130235000 -0300" channel="nhk_world_premium.claro.br">
     <title lang="pt">Late Night Show With Nitty And Gritty</title>
@@ -24973,39 +25060,39 @@
     <title lang="pt">ZonaDocu: Arma de Guerra - Violencia Sexual Contra Los Hombres</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129020000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129173000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+  <programme start="20261129160000 -0300" stop="20261129183000 -0300" channel="premiere_2.claro.br">
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
-  <programme start="20261129173000 -0300" stop="20261129183000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Pré-Hora: Internacional x Bragantino - Ao Vivo</title>
+  <programme start="20261129183000 -0300" stop="20261129193000 -0300" channel="premiere_2.claro.br">
+    <title lang="pt">Pré-Hora: Atlético-MG x Vasco - Ao Vivo</title>
   </programme>
-  <programme start="20261129183000 -0300" stop="20261129213000 -0300" channel="premiere_2.claro.br">
-    <title lang="pt">Internacional x Bragantino - Ao Vivo</title>
+  <programme start="20261129193000 -0300" stop="20261129214000 -0300" channel="premiere_2.claro.br">
+    <title lang="pt">Atlético-MG x Vasco - Ao Vivo</title>
   </programme>
-  <programme start="20261129213000 -0300" stop="20261130000000 -0300" channel="premiere_2.claro.br">
+  <programme start="20261129214000 -0300" stop="20261130000000 -0300" channel="premiere_2.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="premiere_2.claro.br">
@@ -25141,33 +25228,33 @@
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129020000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129180000 -0300" channel="premiere_5.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+  <programme start="20261129160000 -0300" stop="20261129181000 -0300" channel="premiere_5.claro.br">
+    <title lang="pt">Vitória x Santos - Ao Vivo</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="premiere_5.claro.br">
+  <programme start="20261129181000 -0300" stop="20261129200000 -0300" channel="premiere_5.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="premiere_5.claro.br">
@@ -27559,7 +27646,7 @@
     <title lang="pt">Globo Repórter</title>
   </programme>
   <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="globo_hd_(eptv).claro.br">
-    <title lang="pt">Antena Paulista</title>
+    <title lang="pt">Espia Só</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129083500 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Auto Esporte</title>
@@ -27583,7 +27670,7 @@
     <title lang="pt">Bora Pro Jogo</title>
   </programme>
   <programme start="20261129154500 -0300" stop="20261129181000 -0300" channel="globo_hd_(eptv).claro.br">
-    <title lang="pt">Coritiba x Flamengo - Ao Vivo</title>
+    <title lang="pt">Vitória x Santos - Ao Vivo</title>
   </programme>
   <programme start="20261129181000 -0300" stop="20261129203000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Domingão Com Huck</title>
@@ -27601,13 +27688,16 @@
     <title lang="pt">Comédia Na Madruga - Vai Que Cola I</title>
   </programme>
   <programme start="20261130032500 -0300" stop="20261130040000 -0300" channel="globo_hd_(eptv).claro.br">
-    <title lang="pt">Comédia Na Madruga - Vai Que Cola II</title>
+    <title lang="pt">Terra da Gente</title>
   </programme>
   <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Hora Um</title>
   </programme>
-  <programme start="20261130060000 -0300" stop="20261130083000 -0300" channel="globo_hd_(eptv).claro.br">
+  <programme start="20261130060000 -0300" stop="20261130073000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Bom Dia SP</title>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130083000 -0300" channel="globo_hd_(eptv).claro.br">
+    <title lang="pt">Bom Dia Cidade</title>
   </programme>
   <programme start="20261130083000 -0300" stop="20261130093000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Bom Dia Brasil</title>
@@ -27630,8 +27720,11 @@
   <programme start="20261130144500 -0300" stop="20261130153000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Roque Santeiro</title>
   </programme>
-  <programme start="20261130153000 -0300" stop="20261130170000 -0300" channel="globo_hd_(eptv).claro.br">
+  <programme start="20261130153000 -0300" stop="20261130165000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Sessão da Tarde: Flores de Aço</title>
+  </programme>
+  <programme start="20261130165000 -0300" stop="20261130170000 -0300" channel="globo_hd_(eptv).claro.br">
+    <title lang="pt">Boletim EPTV Cidade</title>
   </programme>
   <programme start="20261130170000 -0300" stop="20261130174000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Vale a Pena Ver de Novo: A Dona do Pedaço</title>
@@ -27691,7 +27784,7 @@
     <title lang="pt">Record Teen - Todo Mundo Odeia o Chris</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="record_hd.claro.br">
-    <title lang="pt">Cine Maior</title>
+    <title lang="pt">Cine Maior: Policial em Apuros</title>
   </programme>
   <programme start="20261129160000 -0300" stop="20261129183000 -0300" channel="record_hd.claro.br">
     <title lang="pt">Acerte ou Caia</title>
@@ -28170,13 +28263,10 @@
   <programme start="20261130024500 -0300" stop="20261130031500 -0300" channel="futura_hd.claro.br">
     <title lang="pt">Pequenas Empresas &amp; Grandes Negócios</title>
   </programme>
-  <programme start="20261130031500 -0300" stop="20261130034500 -0300" channel="futura_hd.claro.br">
+  <programme start="20261130031500 -0300" stop="20261130035500 -0300" channel="futura_hd.claro.br">
     <title lang="pt">Somos Museus</title>
   </programme>
-  <programme start="20261130034500 -0300" stop="20261130040000 -0300" channel="futura_hd.claro.br">
-    <title lang="pt">Desafio Nas Escolas</title>
-  </programme>
-  <programme start="20261130040000 -0300" stop="20261130043000 -0300" channel="futura_hd.claro.br">
+  <programme start="20261130035500 -0300" stop="20261130043000 -0300" channel="futura_hd.claro.br">
     <title lang="pt">Conexão</title>
   </programme>
   <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="futura_hd.claro.br">
@@ -29754,7 +29844,7 @@
   <programme start="20261130225800 -0300" stop="20261130234600 -0300" channel="discovery_home_&amp;_health_hd_.claro.br">
     <title lang="pt">Pesadelo na Cozinha com Gordon Ramsay</title>
   </programme>
-  <programme start="20261130234600 -0300" stop="20261201060000 -0300" channel="discovery_home_&amp;_health_hd_.claro.br">
+  <programme start="20261130234600 -0300" stop="20261201003400 -0300" channel="discovery_home_&amp;_health_hd_.claro.br">
     <title lang="pt">O Sócio</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129004800 -0300" channel="multishow_hd_.claro.br">
@@ -30420,116 +30510,116 @@
   <programme start="20261130235800 -0300" stop="20261201010200 -0300" channel="viva_hd.claro.br">
     <title lang="pt">Belíssima</title>
   </programme>
-  <programme start="20261129000000 -0300" stop="20261129010000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Aquecimento sportv - Fórmula 1 - Ao Vivo</title>
+  <programme start="20261129010000 -0300" stop="20261129020000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Acesso Total - Ippon - Ep. 4</title>
   </programme>
-  <programme start="20261129010000 -0300" stop="20261129030000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Programação sportv 3</title>
+  <programme start="20261129020000 -0300" stop="20261129025500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">VT - Argentina x Uruguai</title>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+  <programme start="20261129025500 -0300" stop="20261129035500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">VT - Argentina x Costa Rica</title>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129070000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - GP dos EUA</title>
+  <programme start="20261129035500 -0300" stop="20261129045500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - Classificação - GP do Catar</title>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129090000 -0300" channel="sportv_3_hd_.claro.br">
+  <programme start="20261129045500 -0300" stop="20261129055500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP do Catar</title>
+  </programme>
+  <programme start="20261129055500 -0300" stop="20261129075500 -0300" channel="sportv_3_hd_.claro.br">
     <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
   </programme>
-  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Brasil</title>
-  </programme>
-  <programme start="20261129100000 -0300" stop="20261129110500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Canadá</title>
-  </programme>
-  <programme start="20261129110500 -0300" stop="20261129112500 -0300" channel="sportv_3_hd_.claro.br">
+  <programme start="20261129075500 -0300" stop="20261129081500 -0300" channel="sportv_3_hd_.claro.br">
     <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
   </programme>
-  <programme start="20261129112500 -0300" stop="20261129115500 -0300" channel="sportv_3_hd_.claro.br">
+  <programme start="20261129081500 -0300" stop="20261129085000 -0300" channel="sportv_3_hd_.claro.br">
     <title lang="pt">Lendas Ayrton Senna</title>
   </programme>
-  <programme start="20261129115500 -0300" stop="20261129125000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Feminina - Tóquio, Japão</title>
+  <programme start="20261129085000 -0300" stop="20261129100500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 2 - Etapa do Catar - Ao Vivo</title>
   </programme>
-  <programme start="20261129125000 -0300" stop="20261129135000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Masculina - Tóquio, Japão</title>
+  <programme start="20261129100500 -0300" stop="20261129111000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP do Catar</title>
   </programme>
-  <programme start="20261129135000 -0300" stop="20261129163000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Programação sportv 3</title>
+  <programme start="20261129111000 -0300" stop="20261129121500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - Classificação - GP do Catar</title>
   </programme>
-  <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Momentos Olímpicos Inesquecíveis - Ásia Parte 2</title>
+  <programme start="20261129121500 -0300" stop="20261129123000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
   </programme>
-  <programme start="20261129170000 -0300" stop="20261129190000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
+  <programme start="20261129123000 -0300" stop="20261129150000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar - Ao Vivo</title>
   </programme>
-  <programme start="20261129190000 -0300" stop="20261129200500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Bahrein</title>
-  </programme>
-  <programme start="20261129200500 -0300" stop="20261129221000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Surfe - Melhores Momentos - Etapa de Saquarema</title>
-  </programme>
-  <programme start="20261129221000 -0300" stop="20261129223000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Heróis do Futuro: Ítalo Ferreira - Surfe</title>
-  </programme>
-  <programme start="20261129223000 -0300" stop="20261129233000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">WSL Replay 2026 - Inside Pro Surfing - Lexus Trestles Pro</title>
-  </programme>
-  <programme start="20261129233000 -0300" stop="20261130003000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Feminina - Tóquio, Japão</title>
-  </programme>
-  <programme start="20261130003000 -0300" stop="20261130014000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Programação sportv 3</title>
-  </programme>
-  <programme start="20261130014000 -0300" stop="20261130031000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Programação sportv 3</title>
-  </programme>
-  <programme start="20261130031000 -0300" stop="20261130041500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">SLS - Liga Mundial De Skates Street - Final Masculina - Tóquio, Japão</title>
-  </programme>
-  <programme start="20261130041500 -0300" stop="20261130043500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Heróis do Futuro: Paulo André - Atletismo</title>
-  </programme>
-  <programme start="20261130043500 -0300" stop="20261130045500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Heróis do Futuro: Vitória Rosa - Atletismo</title>
-  </programme>
-  <programme start="20261130045500 -0300" stop="20261130070000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Diamond League - 11ª Etapa - Londres, Inglaterra</title>
-  </programme>
-  <programme start="20261130070000 -0300" stop="20261130090000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Diamond League - 12ª Etapa - Lausanne, Suiça</title>
-  </programme>
-  <programme start="20261130090000 -0300" stop="20261130110500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Diamond League - 13ª Etapa - Silésia, Polônia</title>
-  </programme>
-  <programme start="20261130110500 -0300" stop="20261130130000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Diamond League - 14ª Etapa - Zurique, Suiça</title>
-  </programme>
-  <programme start="20261130130000 -0300" stop="20261130150000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica</title>
-  </programme>
-  <programme start="20261130150000 -0300" stop="20261130170000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - GP de Las Vegas</title>
-  </programme>
-  <programme start="20261130170000 -0300" stop="20261130190000 -0300" channel="sportv_3_hd_.claro.br">
+  <programme start="20261129150000 -0300" stop="20261129170000 -0300" channel="sportv_3_hd_.claro.br">
     <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
   </programme>
-  <programme start="20261130190000 -0300" stop="20261130200000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Canadá</title>
+  <programme start="20261129170000 -0300" stop="20261129173000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Lendas Ayrton Senna</title>
   </programme>
-  <programme start="20261130200000 -0300" stop="20261130205500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">WSL Replay 2026 - Philippines Pro</title>
+  <programme start="20261129173000 -0300" stop="20261129195000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
   </programme>
-  <programme start="20261130205500 -0300" stop="20261130215000 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">WSL Replay 2026 - Inside Pro Surfing - Lexus Trestles Pro</title>
+  <programme start="20261129195000 -0300" stop="20261129213000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Futebol de Areia: Vasco x Jocay Central - Ao Vivo</title>
   </programme>
-  <programme start="20261130215000 -0300" stop="20261130220500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Heróis do Futuro: Ítalo Ferreira - Surfe</title>
+  <programme start="20261129213000 -0300" stop="20261129222500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Finais Clássicas – Futebol Masculino Rio 2016</title>
   </programme>
-  <programme start="20261130220500 -0300" stop="20261130230500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Circuito Mundial De Surfe - Melhores Momentos - Episódio Especial Yago Dora e Luana Silva</title>
+  <programme start="20261129222500 -0300" stop="20261129225500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Baú do Esporte: Lendas</title>
   </programme>
-  <programme start="20261130230500 -0300" stop="20261201000500 -0300" channel="sportv_3_hd_.claro.br">
-    <title lang="pt">Circuito Mundial De Surfe - Melhores Momentos - Episódio Especial Yago Dora e Luana Silva</title>
+  <programme start="20261129225500 -0300" stop="20261129235500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
+  </programme>
+  <programme start="20261129235500 -0300" stop="20261130020000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130025500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Finais Clássicas – Tênis Masculino Rio 2016</title>
+  </programme>
+  <programme start="20261130025500 -0300" stop="20261130045500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+  </programme>
+  <programme start="20261130045500 -0300" stop="20261130073000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do México</title>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Lendas Ayrton Senna</title>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130094500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">VT - Futebol de Areia: Juventus-SC x Utrahuilca FC</title>
+  </programme>
+  <programme start="20261130094500 -0300" stop="20261130113000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Futebol de Areia: CA Argentino x Juventus-SC - Ao Vivo</title>
+  </programme>
+  <programme start="20261130113000 -0300" stop="20261130120000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Baú do Esporte: Lendas</title>
+  </programme>
+  <programme start="20261130120000 -0300" stop="20261130140000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+  </programme>
+  <programme start="20261130140000 -0300" stop="20261130154500 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">VT - Futebol de Areia: SP. Luqueño x América-RN</title>
+  </programme>
+  <programme start="20261130154500 -0300" stop="20261130173000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Futebol de Areia: A. Tito Drago x América-RN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130173000 -0300" stop="20261130183000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Finais Clássicas – Tênis Masculino Rio 2016</title>
+  </programme>
+  <programme start="20261130183000 -0300" stop="20261130193000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Mônaco</title>
+  </programme>
+  <programme start="20261130193000 -0300" stop="20261130203000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Catar</title>
+  </programme>
+  <programme start="20261130203000 -0300" stop="20261130223000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+  </programme>
+  <programme start="20261130223000 -0300" stop="20261130230000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Vitórias Para Sempre - Rubinho - Hockenheim 2000</title>
+  </programme>
+  <programme start="20261130230000 -0300" stop="20261201003000 -0300" channel="sportv_3_hd_.claro.br">
+    <title lang="pt">Tênis de Mesa por Equipes Mistas - Fase de Grupos - China - Ao Vivo</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129013000 -0300" channel="arte_1_hd.claro.br">
     <title lang="pt">Cine Clube Arte 1: Francofonia - Louvre Sob Ocupação</title>
@@ -32952,11 +33042,14 @@
   <programme start="20261130233000 -0300" stop="20261201003000 -0300" channel="band_news_hd.claro.br">
     <title lang="pt">Canal Livre</title>
   </programme>
-  <programme start="20261129003000 -0300" stop="20261129023000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">VT - Leeds x Coventry City</title>
+  <programme start="20261129000000 -0300" stop="20261129023000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
   </programme>
-  <programme start="20261129023000 -0300" stop="20261129033000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Bola da Vez</title>
+  <programme start="20261129023000 -0300" stop="20261129030000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129033000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261129033000 -0300" stop="20261129042000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">Moto 3</title>
@@ -32971,40 +33064,31 @@
     <title lang="pt">Moto 3: GP da Comunidade Valenciana - Ao Vivo</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129091500 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Moto 2: GP da Comunidade Valenciana - Ao Vivo</title>
+    <title lang="pt">MotoGP</title>
   </programme>
   <programme start="20261129091500 -0300" stop="20261129110000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana - Ao Vivo</title>
   </programme>
-  <programme start="20261129110000 -0300" stop="20261129131000 -0300" channel="espn_4_hd.claro.br">
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">Fulham x Bournemouth - Ao Vivo</title>
   </programme>
-  <programme start="20261129131000 -0300" stop="20261129133000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Momento ESPN</title>
+  <programme start="20261129130000 -0300" stop="20261129143000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Linha de Passe: Mesa-Redonda</title>
   </programme>
-  <programme start="20261129133000 -0300" stop="20261129150000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Nascar Brasil: Etapa de Brasília - Ao Vivo</title>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Sportscenter Abre o Jogo: NFL - Ao Vivo</title>
   </programme>
-  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="espn_4_hd.claro.br">
+  <programme start="20261129150000 -0300" stop="20261129181500 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">NFL Redzone - Ao Vivo</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="espn_4_hd.claro.br">
+  <programme start="20261129181500 -0300" stop="20261129213000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">NFL Redzone - Ao Vivo</title>
   </programme>
-  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
+  <programme start="20261129213000 -0300" stop="20261129220000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
-  </programme>
-  <programme start="20261129190000 -0300" stop="20261129213000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">NFL Redzone - Ao Vivo</title>
-  </programme>
-  <programme start="20261129213000 -0300" stop="20261129233000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">VT - Arsenal x Manchester City</title>
-  </programme>
-  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Inside Serie A</title>
+  <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">VT - Everton x Liverpool</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana</title>
@@ -33025,19 +33109,19 @@
     <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Bola da Vez</title>
+    <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
   <programme start="20261130080000 -0300" stop="20261130100000 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">MotoGP: GP da Comunidade Valenciana</title>
   </programme>
-  <programme start="20261130100000 -0300" stop="20261130120000 -0300" channel="espn_4_hd.claro.br">
+  <programme start="20261130100000 -0300" stop="20261130115500 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">VT - Fortaleza x Criciúma</title>
   </programme>
-  <programme start="20261130120000 -0300" stop="20261130123000 -0300" channel="espn_4_hd.claro.br">
+  <programme start="20261130115500 -0300" stop="20261130122500 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">Inside Serie A</title>
   </programme>
-  <programme start="20261130123000 -0300" stop="20261130125500 -0300" channel="espn_4_hd.claro.br">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
+  <programme start="20261130122500 -0300" stop="20261130125500 -0300" channel="espn_4_hd.claro.br">
+    <title lang="pt">Clássicos ESPN</title>
   </programme>
   <programme start="20261130125500 -0300" stop="20261130145500 -0300" channel="espn_4_hd.claro.br">
     <title lang="pt">Goztepe x Trabzonspor - Ao Vivo</title>
@@ -33063,11 +33147,11 @@
   <programme start="20261129000000 -0300" stop="20261129003000 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
   </programme>
-  <programme start="20261129003000 -0300" stop="20261129013000 -0300" channel="espn_hd_.claro.br">
-    <title lang="pt">Sportscenter</title>
-  </programme>
   <programme start="20261129003000 -0300" stop="20261129010000 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">Clássicos ESPN</title>
+  </programme>
+  <programme start="20261129003000 -0300" stop="20261129013000 -0300" channel="espn_hd_.claro.br">
+    <title lang="pt">Sportscenter</title>
   </programme>
   <programme start="20261129010000 -0300" stop="20261129030000 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">Internazionale x Genoa - Ao Vivo</title>
@@ -33078,11 +33162,11 @@
   <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129041500 -0300" channel="espn_hd_.claro.br">
-    <title lang="pt">Momento CBTênis</title>
-  </programme>
   <programme start="20261129040000 -0300" stop="20261129062000 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">VT - Palmeiras x Estudiantes</title>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129041500 -0300" channel="espn_hd_.claro.br">
+    <title lang="pt">Momento CBTênis</title>
   </programme>
   <programme start="20261129041500 -0300" stop="20261129051500 -0300" channel="espn_hd_.claro.br">
     <title lang="pt">Sportscenter</title>
@@ -33469,37 +33553,40 @@
     <title lang="pt">Sail GP</title>
   </programme>
   <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">The Golf Brasil</title>
+    <title lang="pt">Inside Sailing</title>
   </programme>
-  <programme start="20261129090000 -0300" stop="20261129091500 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Oléé</title>
-  </programme>
-  <programme start="20261129091500 -0300" stop="20261129111500 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Rostov x Krasnodar - Ao Vivo</title>
-  </programme>
-  <programme start="20261129111500 -0300" stop="20261129113000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Pré-Jogo - Ao Vivo</title>
-  </programme>
-  <programme start="20261129113000 -0300" stop="20261129133000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Krylya Sovetov x Dinamo Moscou - Ao Vivo</title>
-  </programme>
-  <programme start="20261129133000 -0300" stop="20261129153000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Turismo 1.4</title>
-  </programme>
-  <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Gearing Up</title>
-  </programme>
-  <programme start="20261129160000 -0300" stop="20261129174500 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Pro Tour STU Salvador: Finais Park Feminino e Masculino - Ao Vivo</title>
-  </programme>
-  <programme start="20261129174500 -0300" stop="20261129180000 -0300" channel="band_sports_hd_.claro.br">
+  <programme start="20261129090000 -0300" stop="20261129091000 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">Vila Bandsports</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Esporte Agora - Ao Vivo</title>
+  <programme start="20261129091000 -0300" stop="20261129111500 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Rostov x Krasnodar - Ao Vivo</title>
   </programme>
-  <programme start="20261129190000 -0300" stop="20261129203000 -0300" channel="band_sports_hd_.claro.br">
+  <programme start="20261129111500 -0300" stop="20261129112500 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Pré-Jogo - Ao Vivo</title>
+  </programme>
+  <programme start="20261129112500 -0300" stop="20261129133000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Krylya Sovetov x Dinamo Moscou - Ao Vivo</title>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129141500 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Mundo PBR</title>
+  </programme>
+  <programme start="20261129141500 -0300" stop="20261129142000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Vila Bandsports</title>
+  </programme>
+  <programme start="20261129142000 -0300" stop="20261129163000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Pro Tour STU Salvador: Finais Park Feminino e Masculino - Ao Vivo</title>
+  </programme>
+  <programme start="20261129163000 -0300" stop="20261129174500 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">Padel Pro League</title>
+  </programme>
+  <programme start="20261129174500 -0300" stop="20261129190000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Padel Pro League</title>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">The Golf Brasil</title>
+  </programme>
+  <programme start="20261129193000 -0300" stop="20261129203000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Fórum Sou do Esporte</title>
   </programme>
   <programme start="20261129203000 -0300" stop="20261129220000 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">Tempo Técnico - Ao Vivo</title>
@@ -33507,17 +33594,17 @@
   <programme start="20261129220000 -0300" stop="20261129233000 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">Encontro de Craques</title>
   </programme>
-  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">The Golf Brasil</title>
-  </programme>
-  <programme start="20261130000000 -0300" stop="20261130014500 -0300" channel="band_sports_hd_.claro.br">
+  <programme start="20261129233000 -0300" stop="20261130011500 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">VT - Rostov x Krasnodar</title>
   </programme>
-  <programme start="20261130014500 -0300" stop="20261130030000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Turismo 1.4</title>
+  <programme start="20261130011500 -0300" stop="20261130021500 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Padel Pro League</title>
   </programme>
-  <programme start="20261130030000 -0300" stop="20261130033000 -0300" channel="band_sports_hd_.claro.br">
-    <title lang="pt">Gearing Up</title>
+  <programme start="20261130021500 -0300" stop="20261130031500 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Papo de Paddock</title>
+  </programme>
+  <programme start="20261130031500 -0300" stop="20261130033000 -0300" channel="band_sports_hd_.claro.br">
+    <title lang="pt">Vila Bandsports</title>
   </programme>
   <programme start="20261130033000 -0300" stop="20261130050000 -0300" channel="band_sports_hd_.claro.br">
     <title lang="pt">SFT Combat</title>
@@ -34765,7 +34852,7 @@
     <title lang="pt">F1: The Inside Line</title>
   </programme>
   <programme start="20261129063000 -0300" stop="20261129083000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Rugby Nations Championship</title>
+    <title lang="pt">VT - Rugby Nations Championship: Inglaterra x Nova Zelândia</title>
   </programme>
   <programme start="20261129070000 -0300" stop="20261129093000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">VT - NHL: Toronto Maple Leafs x Boston Bruins</title>
@@ -34776,23 +34863,29 @@
   <programme start="20261129093000 -0300" stop="20261129113000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">VT - Espanha x Chile</title>
   </programme>
-  <programme start="20261129103000 -0300" stop="20261129123000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Estudiantes x Palmeiras</title>
+  <programme start="20261129103000 -0300" stop="20261129125000 -0300" channel="espn_5_hd.claro.br">
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
   </programme>
   <programme start="20261129113000 -0300" stop="20261129123000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">Bola da Vez</title>
+    <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
   <programme start="20261129123000 -0300" stop="20261129133000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Resenha</title>
   </programme>
-  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="espn_5_hd.claro.br">
+  <programme start="20261129125000 -0300" stop="20261129132000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Especial Libertadores: Campanha do Campeão</title>
   </programme>
-  <programme start="20261129130000 -0300" stop="20261129153000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Futebol Americano Universitário</title>
+  <programme start="20261129132000 -0300" stop="20261129135000 -0300" channel="espn_5_hd.claro.br">
+    <title lang="pt">Spirit of Yatching: Rolex Middle Sea Race</title>
   </programme>
   <programme start="20261129133000 -0300" stop="20261129153000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Campeonato Argentino</title>
+  </programme>
+  <programme start="20261129135000 -0300" stop="20261129151500 -0300" channel="espn_5_hd.claro.br">
+    <title lang="pt">VT - Nascar Brasil: Etapa de Brasília</title>
+  </programme>
+  <programme start="20261129151500 -0300" stop="20261129153000 -0300" channel="espn_5_hd.claro.br">
+    <title lang="pt">Momento ESPN</title>
   </programme>
   <programme start="20261129153000 -0300" stop="20261129170000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Mundial de Motovelocidade</title>
@@ -34822,13 +34915,13 @@
     <title lang="pt">VT - ESPN KnockOut: Isaac Guevara x Alan León Mendoza</title>
   </programme>
   <programme start="20261129230000 -0300" stop="20261130010000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Rugby Nations Championship</title>
+    <title lang="pt">VT - Rugby Nations Championship: França x África do Sul</title>
   </programme>
   <programme start="20261130010000 -0300" stop="20261130021500 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Mundial de Motovelocidade</title>
   </programme>
   <programme start="20261130013000 -0300" stop="20261130040000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Futebol Americano Universitário</title>
+    <title lang="pt">VT - Futebol Americano Universitário: Geórgia Tech x Geórgia</title>
   </programme>
   <programme start="20261130021500 -0300" stop="20261130033000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">Mundial de Motovelocidade</title>
@@ -34846,7 +34939,7 @@
     <title lang="pt">ESPN Filmes</title>
   </programme>
   <programme start="20261130060000 -0300" stop="20261130080000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Estudiantes x Palmeiras</title>
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
   </programme>
   <programme start="20261130073000 -0300" stop="20261130090000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">VT - Nascar Brasil: Etapa de Brasília</title>
@@ -34855,7 +34948,7 @@
     <title lang="pt">VT - Southampton x Middlesbrough</title>
   </programme>
   <programme start="20261130090000 -0300" stop="20261130110000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Rugby Nations Championship</title>
+    <title lang="pt">VT - Rugby Nations Championship: Inglaterra x Nova Zelândia</title>
   </programme>
   <programme start="20261130100000 -0300" stop="20261130110000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">ATP 75 Florianópolis e ITF 75 Florianópolis</title>
@@ -34864,7 +34957,7 @@
     <title lang="pt">ATP 75 Florianópolis e ITF 75 Florianópolis</title>
   </programme>
   <programme start="20261130110000 -0300" stop="20261130130000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Rugby Nations Championship</title>
+    <title lang="pt">VT - Rugby Nations Championship: França x África do Sul</title>
   </programme>
   <programme start="20261130120000 -0300" stop="20261130140000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">ATP 75 Florianópolis e ITF 75 Florianópolis</title>
@@ -34876,7 +34969,7 @@
     <title lang="pt">VT - Nascar Brasil: Etapa de Brasília</title>
   </programme>
   <programme start="20261130153000 -0300" stop="20261130173000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Rugby Nations Championship</title>
+    <title lang="pt">VT - Rugby Nations Championship: França x África do Sul</title>
   </programme>
   <programme start="20261130153000 -0300" stop="20261130180000 -0300" channel="espn_5_hd.claro.br">
     <title lang="pt">VT - NFL: Seattle Seahawks x San Francisco 49ers</title>
@@ -34903,46 +34996,154 @@
     <title lang="pt">ATP 75 Florianópolis e ITF 75 Florianópolis</title>
   </programme>
   <programme start="20261130213000 -0300" stop="20261130233000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">VT - Inter de Milão x Genoa</title>
+    <title lang="pt">VT - Internazionale x Genoa</title>
   </programme>
   <programme start="20261130233000 -0300" stop="20261201003000 -0300" channel="espn_5_hd.claro.br">
-    <title lang="pt">Bola da Vez</title>
+    <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
-  <programme start="20261129015500 -0300" stop="20261129055500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129003000 -0300" stop="20261129011500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
   </programme>
-  <programme start="20261129055500 -0300" stop="20261129095500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129011500 -0300" stop="20261129020000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Na Palma da Mari - Entre Mulheres</title>
   </programme>
-  <programme start="20261129095500 -0300" stop="20261129135500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129020000 -0300" stop="20261129024500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
   </programme>
-  <programme start="20261129135500 -0300" stop="20261129175500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129024500 -0300" stop="20261129034500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
   </programme>
-  <programme start="20261129175500 -0300" stop="20261129215500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129034500 -0300" stop="20261129050000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">WW: Edição Especial</title>
   </programme>
-  <programme start="20261129215500 -0300" stop="20261130015500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Prime Time</title>
   </programme>
-  <programme start="20261130015500 -0300" stop="20261130055500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129060000 -0300" stop="20261129093000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Newsroom</title>
   </programme>
-  <programme start="20261130055500 -0300" stop="20261130095500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129093000 -0300" stop="20261129110000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
   </programme>
-  <programme start="20261130095500 -0300" stop="20261130135500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - WW</title>
   </programme>
-  <programme start="20261130135500 -0300" stop="20261130175500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129120000 -0300" stop="20261129125700 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
   </programme>
-  <programme start="20261130175500 -0300" stop="20261130215500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129125700 -0300" stop="20261129130000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Talks</title>
   </programme>
-  <programme start="20261130215500 -0300" stop="20261201015500 -0300" channel="cnn_brasil_hd.claro.br">
-    <title lang="pt">Programação CNN Brasil</title>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129145700 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129145700 -0300" stop="20261129150000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Talks</title>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129154500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Resenha do Dinheiro</title>
+  </programme>
+  <programme start="20261129154500 -0300" stop="20261129155000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Boletim CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129155000 -0300" stop="20261129162000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Sinais Vitais - Dr. Kalil Entrevista</title>
+  </programme>
+  <programme start="20261129162000 -0300" stop="20261129171500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129171500 -0300" stop="20261129181500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Fora da Ordem</title>
+  </programme>
+  <programme start="20261129181500 -0300" stop="20261129191500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agora - Ao Vivo</title>
+  </programme>
+  <programme start="20261129191500 -0300" stop="20261129200000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129204500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Prime Time - Ao Vivo</title>
+  </programme>
+  <programme start="20261129204500 -0300" stop="20261129211500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">É Negócio</title>
+  </programme>
+  <programme start="20261129211500 -0300" stop="20261129220000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129231500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">WW: Edição Especial - Ao Vivo</title>
+  </programme>
+  <programme start="20261129231500 -0300" stop="20261130000000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Viagem &amp; Gastronomia</title>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130004500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Prime Time</title>
+  </programme>
+  <programme start="20261130004500 -0300" stop="20261130014500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Fora da Ordem</title>
+  </programme>
+  <programme start="20261130014500 -0300" stop="20261130021500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">É Negócio</title>
+  </programme>
+  <programme start="20261130021500 -0300" stop="20261130030000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Esportes S/A</title>
+  </programme>
+  <programme start="20261130030000 -0300" stop="20261130040000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">O Grande Debate - Edição Fim de Semana</title>
+  </programme>
+  <programme start="20261130040000 -0300" stop="20261130051200 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">WW: Edição Especial</title>
+  </programme>
+  <programme start="20261130051200 -0300" stop="20261130055500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Prime Time</title>
+  </programme>
+  <programme start="20261130055500 -0300" stop="20261130060000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agro News - Ao Vivo</title>
+  </programme>
+  <programme start="20261130060000 -0300" stop="20261130085500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Novo Dia - Ao Vivo</title>
+  </programme>
+  <programme start="20261130085500 -0300" stop="20261130090000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130090000 -0300" stop="20261130115500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Live CNN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130115500 -0300" stop="20261130120000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130120000 -0300" stop="20261130145500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Bastidores CNN - Ao Vivo</title>
+  </programme>
+  <programme start="20261130145500 -0300" stop="20261130150000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130150000 -0300" stop="20261130175000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN 360º - Ao Vivo</title>
+  </programme>
+  <programme start="20261130175000 -0300" stop="20261130180000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Mercado - Ao Vivo</title>
+  </programme>
+  <programme start="20261130180000 -0300" stop="20261130195500 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">Hora H - Ao Vivo</title>
+  </programme>
+  <programme start="20261130195500 -0300" stop="20261130200000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Agro News</title>
+  </programme>
+  <programme start="20261130200000 -0300" stop="20261130220000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">CNN Prime Time - Ao Vivo</title>
+  </programme>
+  <programme start="20261130220000 -0300" stop="20261130230000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">WW - Ao Vivo</title>
+  </programme>
+  <programme start="20261130230000 -0300" stop="20261130233000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">O Grande Debate</title>
+  </programme>
+  <programme start="20261130233000 -0300" stop="20261201000000 -0300" channel="cnn_brasil_hd.claro.br">
+    <title lang="pt">É Negócio</title>
   </programme>
   <programme start="20261129004500 -0300" stop="20261129013000 -0300" channel="history_hd.claro.br">
     <title lang="pt">Inacreditável Com Dan Aykroyd</title>
@@ -35143,19 +35344,19 @@
     <title lang="pt">Sportscenter Americano - Ao Vivo</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129110000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Bola da Vez</title>
+    <title lang="pt">Bola da Vez: Aline Pellegrino, Diretora de Legado da Copa do Mundo Feminina</title>
   </programme>
-  <programme start="20261129110000 -0300" stop="20261129113000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Spirit of Yachting: Rolex Middle Sea Race</title>
-  </programme>
-  <programme start="20261129113000 -0300" stop="20261129120000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Premier League Stories</title>
-  </programme>
-  <programme start="20261129120000 -0300" stop="20261129133000 -0300" channel="espn_2_hd.claro.br">
+  <programme start="20261129110000 -0300" stop="20261129123000 -0300" channel="espn_2_hd.claro.br">
     <title lang="pt">Linha de Passe: Mesa-Redonda</title>
   </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="espn_2_hd.claro.br">
+    <title lang="pt">Spirit of Yatching: Rolex Middle Sea Race</title>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="espn_2_hd.claro.br">
+    <title lang="pt">Premier League Stories</title>
+  </programme>
   <programme start="20261129133000 -0300" stop="20261129153000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Rugby Nations Championship - Ao Vivo</title>
+    <title lang="pt">Rugby Nations Championship: França x África do Sul - Ao Vivo</title>
   </programme>
   <programme start="20261129153000 -0300" stop="20261129163000 -0300" channel="espn_2_hd.claro.br">
     <title lang="pt">Mundial de Motovelocidade</title>
@@ -35163,14 +35364,14 @@
   <programme start="20261129163000 -0300" stop="20261129184500 -0300" channel="espn_2_hd.claro.br">
     <title lang="pt">Como x Juventus - Ao Vivo</title>
   </programme>
-  <programme start="20261129184500 -0300" stop="20261129200000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Mundial de Motovelocidade</title>
-  </programme>
-  <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="espn_2_hd.claro.br">
-    <title lang="pt">Campeonato Argentino - Ao Vivo</title>
-  </programme>
-  <programme start="20261129220000 -0300" stop="20261129233000 -0300" channel="espn_2_hd.claro.br">
+  <programme start="20261129184500 -0300" stop="20261129202000 -0300" channel="espn_2_hd.claro.br">
     <title lang="pt">VT - Nascar Brasil: Etapa de Brasília</title>
+  </programme>
+  <programme start="20261129202000 -0300" stop="20261129223000 -0300" channel="espn_2_hd.claro.br">
+    <title lang="pt">Boca Juniors x Gimnasia y Esgrima - Ao Vivo</title>
+  </programme>
+  <programme start="20261129223000 -0300" stop="20261129233000 -0300" channel="espn_2_hd.claro.br">
+    <title lang="pt">Mundial de Motovelocidade</title>
   </programme>
   <programme start="20261129233000 -0300" stop="20261130013000 -0300" channel="espn_2_hd.claro.br">
     <title lang="pt">VT - Feyenoord x Ajax</title>
@@ -42807,161 +43008,152 @@
   <programme start="20261130235300 -0300" stop="20261201001600 -0300" channel="tnt_hd_.claro.br">
     <title lang="pt">Todo Mundo Odeia O Chris</title>
   </programme>
-  <programme start="20261129005300 -0300" stop="20261129013500 -0300" channel="space_hd_.claro.br">
+  <programme start="20261129011500 -0300" stop="20261129020000 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129013500 -0300" stop="20261129021900 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129021900 -0300" stop="20261129030100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129030100 -0300" stop="20261129034400 -0300" channel="space_hd_.claro.br">
+  <programme start="20261129020000 -0300" stop="20261129024300 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129034400 -0300" stop="20261129042700 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261129042700 -0300" stop="20261129051000 -0300" channel="space_hd_.claro.br">
+  <programme start="20261129024300 -0300" stop="20261129032700 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129051000 -0300" stop="20261129053300 -0300" channel="space_hd_.claro.br">
+  <programme start="20261129032700 -0300" stop="20261129041100 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129041100 -0300" stop="20261129045400 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129045400 -0300" stop="20261129053500 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129053500 -0300" stop="20261129061400 -0300" channel="space_hd_.claro.br">
     <title lang="pt">Olhos Da Lei</title>
   </programme>
-  <programme start="20261129053300 -0300" stop="20261129060000 -0300" channel="space_hd_.claro.br">
+  <programme start="20261129061400 -0300" stop="20261129065800 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129065800 -0300" stop="20261129074400 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129074400 -0300" stop="20261129082700 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129082700 -0300" stop="20261129091400 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129091400 -0300" stop="20261129095900 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129095900 -0300" stop="20261129104900 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129104900 -0300" stop="20261129113500 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261129113500 -0300" stop="20261129122100 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129122100 -0300" stop="20261129130600 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261129130600 -0300" stop="20261129145200 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Vencer ou Morrer</title>
+  </programme>
+  <programme start="20261129145200 -0300" stop="20261129172000 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Assassinos</title>
+  </programme>
+  <programme start="20261129172000 -0300" stop="20261129190900 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
+  </programme>
+  <programme start="20261129190900 -0300" stop="20261129205300 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Stallone Cobra</title>
+  </programme>
+  <programme start="20261129205300 -0300" stop="20261129230000 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">O Demolidor</title>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130011800 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Possuídos</title>
+  </programme>
+  <programme start="20261130011800 -0300" stop="20261130020000 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130024300 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130024300 -0300" stop="20261130032500 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130032500 -0300" stop="20261130040700 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130040700 -0300" stop="20261130045100 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Miami</title>
+  </programme>
+  <programme start="20261130045100 -0300" stop="20261130053300 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130053300 -0300" stop="20261130060000 -0300" channel="space_hd_.claro.br">
     <title lang="pt">Olhos Da Lei</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129061800 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261129061800 -0300" stop="20261129063200 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261129063200 -0300" stop="20261129065700 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Olhos Da Lei</title>
-  </programme>
-  <programme start="20261129065700 -0300" stop="20261129074100 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130060000 -0300" stop="20261130063900 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129074100 -0300" stop="20261129082400 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130063900 -0300" stop="20261130072700 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129082400 -0300" stop="20261129091000 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130072700 -0300" stop="20261130081200 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129091000 -0300" stop="20261129095700 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130081200 -0300" stop="20261130103400 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Assassinos</title>
+  </programme>
+  <programme start="20261130103400 -0300" stop="20261130122400 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
+  </programme>
+  <programme start="20261130122400 -0300" stop="20261130142500 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">O Demolidor</title>
+  </programme>
+  <programme start="20261130142500 -0300" stop="20261130151000 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
+  </programme>
+  <programme start="20261130151000 -0300" stop="20261130155700 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
+  </programme>
+  <programme start="20261130155700 -0300" stop="20261130163900 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
+  </programme>
+  <programme start="20261130163900 -0300" stop="20261130172800 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129095700 -0300" stop="20261129104200 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261129104200 -0300" stop="20261129114900 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130172800 -0300" stop="20261130181200 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261129114900 -0300" stop="20261129123400 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130181200 -0300" stop="20261130185900 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129123400 -0300" stop="20261129143100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Mortal Kombat</title>
+  <programme start="20261130185900 -0300" stop="20261130194800 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129143100 -0300" stop="20261129163300 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera</title>
+  <programme start="20261130194800 -0300" stop="20261130203300 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261129163300 -0300" stop="20261129184000 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 2</title>
-  </programme>
-  <programme start="20261129184000 -0300" stop="20261129204300 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 3</title>
-  </programme>
-  <programme start="20261129204300 -0300" stop="20261129230000 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 4</title>
-  </programme>
-  <programme start="20261129230000 -0300" stop="20261130013100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Furiosa: Uma Saga Mad Max</title>
-  </programme>
-  <programme start="20261130013100 -0300" stop="20261130021200 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130203300 -0300" stop="20261130212200 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261130021200 -0300" stop="20261130025600 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130025600 -0300" stop="20261130033700 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130033700 -0300" stop="20261130042100 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130212200 -0300" stop="20261130220900 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I. Miami</title>
   </programme>
-  <programme start="20261130042100 -0300" stop="20261130052600 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130052600 -0300" stop="20261130053800 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130053800 -0300" stop="20261130055100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130055100 -0300" stop="20261130060000 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130060000 -0300" stop="20261130060900 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130060900 -0300" stop="20261130062100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Hollywood One on One</title>
-  </programme>
-  <programme start="20261130062100 -0300" stop="20261130070700 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130220900 -0300" stop="20261130230000 -0300" channel="space_hd_.claro.br">
     <title lang="pt">C.S.I</title>
   </programme>
-  <programme start="20261130070700 -0300" stop="20261130075200 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130075200 -0300" stop="20261130083700 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130083700 -0300" stop="20261130092300 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130092300 -0300" stop="20261130100600 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130100600 -0300" stop="20261130105000 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130105000 -0300" stop="20261130113500 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130113500 -0300" stop="20261130121900 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130121900 -0300" stop="20261130130400 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130130400 -0300" stop="20261130135100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I. Miami</title>
-  </programme>
-  <programme start="20261130135100 -0300" stop="20261130143800 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
-  </programme>
-  <programme start="20261130143800 -0300" stop="20261130163900 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera</title>
-  </programme>
-  <programme start="20261130163900 -0300" stop="20261130184100 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 2</title>
-  </programme>
-  <programme start="20261130184100 -0300" stop="20261130204300 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 3</title>
-  </programme>
-  <programme start="20261130204300 -0300" stop="20261130230000 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">Máquina Mortífera 4</title>
-  </programme>
-  <programme start="20261130230000 -0300" stop="20261130232500 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130230000 -0300" stop="20261130232700 -0300" channel="space_hd_.claro.br">
     <title lang="pt">Operação Fronteira Brasil</title>
   </programme>
-  <programme start="20261130232500 -0300" stop="20261130235100 -0300" channel="space_hd_.claro.br">
+  <programme start="20261130232700 -0300" stop="20261130235500 -0300" channel="space_hd_.claro.br">
     <title lang="pt">Operação Fronteira Brasil</title>
   </programme>
-  <programme start="20261130235100 -0300" stop="20261201003500 -0300" channel="space_hd_.claro.br">
-    <title lang="pt">C.S.I</title>
+  <programme start="20261130235500 -0300" stop="20261201004000 -0300" channel="space_hd_.claro.br">
+    <title lang="pt">C.S.I. Farewell</title>
   </programme>
   <programme start="20261129020500 -0300" stop="20261129042500 -0300" channel="megapix_hd_.claro.br">
     <title lang="pt">John Wick 3 - Parabellum</title>
@@ -43497,17 +43689,17 @@
   <programme start="20261130234200 -0300" stop="20261201000400 -0300" channel="id_hd_.claro.br">
     <title lang="pt">Sinais de um Psicopata</title>
   </programme>
-  <programme start="20261129004200 -0300" stop="20261129030900 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261129003700 -0300" stop="20261129030200 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Batman - O Cavaleiro das Trevas</title>
   </programme>
-  <programme start="20261129030900 -0300" stop="20261129045800 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261129030200 -0300" stop="20261129045000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">A Hora Do Vampiro</title>
   </programme>
-  <programme start="20261129045800 -0300" stop="20261129060000 -0300" channel="cinemax_hd_.claro.br">
-    <title lang="pt">HBO Movies</title>
+  <programme start="20261129045000 -0300" stop="20261129052900 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Tour do Dopping</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129064900 -0300" channel="cinemax_hd_.claro.br">
-    <title lang="pt">HBO Movies</title>
+  <programme start="20261129052900 -0300" stop="20261129064900 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One on One</title>
   </programme>
   <programme start="20261129064900 -0300" stop="20261129082900 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Rocket Science</title>
@@ -45900,32 +46092,35 @@
   <programme start="20261129035000 -0300" stop="20261129060000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Adão Negro</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="hbo_hd_2_.claro.br">
-    <title lang="pt">State Of Play 03: Quebrados</title>
+  <programme start="20261129060000 -0300" stop="20261129062900 -0300" channel="hbo_hd_2_.claro.br">
+    <title lang="pt">Salvar Meu Amanhã</title>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129090000 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129062900 -0300" stop="20261129082800 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Segredos do Passado</title>
   </programme>
-  <programme start="20261129090000 -0300" stop="20261129105500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129082800 -0300" stop="20261129102200 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">A Lenda de Tarzan</title>
   </programme>
-  <programme start="20261129105500 -0300" stop="20261129125500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129102200 -0300" stop="20261129105500 -0300" channel="hbo_hd_2_.claro.br">
+    <title lang="pt">Entre Fãs com Tiago Abravanel</title>
+  </programme>
+  <programme start="20261129105500 -0300" stop="20261129125300 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Barbie</title>
   </programme>
-  <programme start="20261129125500 -0300" stop="20261129143000 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129125300 -0300" stop="20261129143000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">O Peixe Pout-pout</title>
   </programme>
-  <programme start="20261129143000 -0300" stop="20261129150500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129143000 -0300" stop="20261129144800 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Narrativas Negras Não Contadas</title>
   </programme>
-  <programme start="20261129150500 -0300" stop="20261129164500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261129144800 -0300" stop="20261129164500 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Megatubarão 2</title>
   </programme>
   <programme start="20261129164500 -0300" stop="20261129190000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Homem-Aranha: De Volta Ao Lar</title>
   </programme>
   <programme start="20261129190000 -0300" stop="20261129213000 -0300" channel="hbo_hd_2_.claro.br">
-    <title lang="pt">HBO Movies</title>
+    <title lang="pt">Homem-Aranha: Um Novo Dia</title>
   </programme>
   <programme start="20261129213000 -0300" stop="20261129234000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Besouro Azul</title>
@@ -45939,32 +46134,32 @@
   <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">O Exterminador do Futuro: A Salvação</title>
   </programme>
-  <programme start="20261130060000 -0300" stop="20261130064500 -0300" channel="hbo_hd_2_.claro.br">
-    <title lang="pt">State Of Play: Violência Inerente</title>
+  <programme start="20261130060000 -0300" stop="20261130070200 -0300" channel="hbo_hd_2_.claro.br">
+    <title lang="pt">State Of Play 03: Quebrados</title>
   </programme>
-  <programme start="20261130064500 -0300" stop="20261130085000 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130070200 -0300" stop="20261130090700 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Lágrimas do Sol</title>
   </programme>
-  <programme start="20261130085000 -0300" stop="20261130103500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130090700 -0300" stop="20261130105100 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Aqueles Que Me Desejam a Morte</title>
   </programme>
-  <programme start="20261130103500 -0300" stop="20261130125500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130105100 -0300" stop="20261130131100 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Homens de Coragem</title>
   </programme>
-  <programme start="20261130125500 -0300" stop="20261130150000 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130131100 -0300" stop="20261130151400 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Madame Durocher</title>
   </programme>
-  <programme start="20261130150000 -0300" stop="20261130171500 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130151400 -0300" stop="20261130173000 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Superman</title>
   </programme>
-  <programme start="20261130171500 -0300" stop="20261130191000 -0300" channel="hbo_hd_2_.claro.br">
+  <programme start="20261130173000 -0300" stop="20261130192400 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Premonição 6: Laços de Sangue</title>
   </programme>
-  <programme start="20261130191000 -0300" stop="20261130210000 -0300" channel="hbo_hd_2_.claro.br">
-    <title lang="pt">Sobrenatural: Agora Entre Nós</title>
+  <programme start="20261130192400 -0300" stop="20261130211000 -0300" channel="hbo_hd_2_.claro.br">
+    <title lang="pt">O Fim da Rua</title>
   </programme>
-  <programme start="20261130210000 -0300" stop="20261130220500 -0300" channel="hbo_hd_2_.claro.br">
-    <title lang="pt">HBO Movies</title>
+  <programme start="20261130211000 -0300" stop="20261130220500 -0300" channel="hbo_hd_2_.claro.br">
+    <title lang="pt">A Idade Dourada</title>
   </programme>
   <programme start="20261130220500 -0300" stop="20261130235500 -0300" channel="hbo_hd_2_.claro.br">
     <title lang="pt">Beekeeper: Rede de Vingança</title>
@@ -46072,7 +46267,7 @@
     <title lang="pt">Quem sou Eu?</title>
   </programme>
   <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="rede_vida_hd.claro.br">
-    <title lang="pt">Kerigma</title>
+    <title lang="pt">Reportagem Que Não Para Na TV</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130010000 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">Conta Comigo</title>
@@ -46095,14 +46290,11 @@
   <programme start="20261130034000 -0300" stop="20261130035000 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">Terço Bizantino</title>
   </programme>
-  <programme start="20261130035000 -0300" stop="20261130045000 -0300" channel="rede_vida_hd.claro.br">
-    <title lang="pt">Conta Comigo</title>
+  <programme start="20261130035000 -0300" stop="20261130040000 -0300" channel="rede_vida_hd.claro.br">
+    <title lang="pt">O Pão Nosso</title>
   </programme>
-  <programme start="20261130045000 -0300" stop="20261130050000 -0300" channel="rede_vida_hd.claro.br">
-    <title lang="pt">Meditação da Palavra Com Frei Gilson</title>
-  </programme>
-  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="rede_vida_hd.claro.br">
-    <title lang="pt">Juntos com São Miguel</title>
+  <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="rede_vida_hd.claro.br">
+    <title lang="pt">Santo Rosário Com Frei Gilson</title>
   </programme>
   <programme start="20261130060000 -0300" stop="20261130063500 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">Terço de Nossa Senhora</title>
@@ -46179,11 +46371,8 @@
   <programme start="20261130180000 -0300" stop="20261130183000 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">O Santo Terço</title>
   </programme>
-  <programme start="20261130183000 -0300" stop="20261130185500 -0300" channel="rede_vida_hd.claro.br">
+  <programme start="20261130183000 -0300" stop="20261130190000 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">JCTV</title>
-  </programme>
-  <programme start="20261130185500 -0300" stop="20261130190000 -0300" channel="rede_vida_hd.claro.br">
-    <title lang="pt">Palavra do Bispo</title>
   </programme>
   <programme start="20261130190000 -0300" stop="20261130195500 -0300" channel="rede_vida_hd.claro.br">
     <title lang="pt">Missa do Santuário da Vida</title>
@@ -46849,39 +47038,39 @@
     <title lang="pt">Oktagon 98</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129020000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129173000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
+  <programme start="20261129160000 -0300" stop="20261129183000 -0300" channel="premiere_hd_2.claro.br">
+    <title lang="pt">Hoje a partir das 19: 30 - Atlético-MG x Vasco</title>
   </programme>
-  <programme start="20261129173000 -0300" stop="20261129183000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Pré-Hora: Internacional x Bragantino - Ao Vivo</title>
+  <programme start="20261129183000 -0300" stop="20261129193000 -0300" channel="premiere_hd_2.claro.br">
+    <title lang="pt">Pré-Hora: Atlético-MG x Vasco - Ao Vivo</title>
   </programme>
-  <programme start="20261129183000 -0300" stop="20261129213000 -0300" channel="premiere_hd_2.claro.br">
-    <title lang="pt">Internacional x Bragantino - Ao Vivo</title>
+  <programme start="20261129193000 -0300" stop="20261129214000 -0300" channel="premiere_hd_2.claro.br">
+    <title lang="pt">Atlético-MG x Vasco - Ao Vivo</title>
   </programme>
-  <programme start="20261129213000 -0300" stop="20261130000000 -0300" channel="premiere_hd_2.claro.br">
+  <programme start="20261129214000 -0300" stop="20261130000000 -0300" channel="premiere_hd_2.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="premiere_hd_2.claro.br">
@@ -46921,36 +47110,36 @@
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129020000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
   <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
-  <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
+  <programme start="20261129140000 -0300" stop="20261129183000 -0300" channel="premiere_hd_3_.claro.br">
+    <title lang="pt">Hoje a partir das 18: 30 - Internacional x Bragantino</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129190000 -0300" channel="premiere_hd_3_.claro.br">
-    <title lang="pt">Vitória x Santos - Ao Vivo</title>
+  <programme start="20261129183000 -0300" stop="20261129204000 -0300" channel="premiere_hd_3_.claro.br">
+    <title lang="pt">Internacional x Bragantino - Ao Vivo</title>
   </programme>
-  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="premiere_hd_3_.claro.br">
+  <programme start="20261129204000 -0300" stop="20261129205000 -0300" channel="premiere_hd_3_.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
-  <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="premiere_hd_3_.claro.br">
+  <programme start="20261129205000 -0300" stop="20261129220000 -0300" channel="premiere_hd_3_.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="premiere_hd_3_.claro.br">
@@ -47065,33 +47254,33 @@
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129000000 -0300" stop="20261129020000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
   <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <title lang="pt">Hoje a partir das 16: 00 - Vitória x Santos</title>
   </programme>
-  <programme start="20261129160000 -0300" stop="20261129180000 -0300" channel="premiere_hd_5_.claro.br">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
+  <programme start="20261129160000 -0300" stop="20261129181000 -0300" channel="premiere_hd_5_.claro.br">
+    <title lang="pt">Vitória x Santos - Ao Vivo</title>
   </programme>
-  <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="premiere_hd_5_.claro.br">
+  <programme start="20261129181000 -0300" stop="20261129200000 -0300" channel="premiere_hd_5_.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
   </programme>
   <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="premiere_hd_5_.claro.br">
