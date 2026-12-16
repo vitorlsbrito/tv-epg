@@ -2890,7 +2890,7 @@
     <title lang="pt">Globo Esporte</title>
   </programme>
   <programme start="20261216124500 -0300" stop="20261216151000 -0300" channel="globo_(eptv).claro.br">
-    <title lang="pt">Futebol 2026</title>
+    <title lang="pt">PSG x Mamelodi Sundowns - Ao Vivo</title>
   </programme>
   <programme start="20261216151000 -0300" stop="20261216162000 -0300" channel="globo_(eptv).claro.br">
     <title lang="pt">Jornal Hoje</title>
@@ -3406,10 +3406,10 @@
     <title lang="pt">Lia, Pedro e o Minimundo</title>
   </programme>
   <programme start="20261216071400 -0300" stop="20261216072900 -0300" channel="tv_brasil.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216072900 -0300" stop="20261216074400 -0300" channel="tv_brasil.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216074400 -0300" stop="20261216075100 -0300" channel="tv_brasil.claro.br">
     <title lang="pt">Carlos Babies</title>
@@ -3583,10 +3583,10 @@
     <title lang="pt">Lia, Pedro e o Minimundo</title>
   </programme>
   <programme start="20261217071400 -0300" stop="20261217072900 -0300" channel="tv_brasil.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217072900 -0300" stop="20261217074400 -0300" channel="tv_brasil.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217074400 -0300" stop="20261217075100 -0300" channel="tv_brasil.claro.br">
     <title lang="pt">Carlos Babies</title>
@@ -5104,7 +5104,7 @@
     <title lang="pt">Jornal GloboNews (5h) - Ao Vivo</title>
   </programme>
   <programme start="20261216060000 -0300" stop="20261216063000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (6h) - Ao Vivo</title>
   </programme>
   <programme start="20261216063000 -0300" stop="20261216082500 -0300" channel="globonews.claro.br">
     <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
@@ -5116,40 +5116,34 @@
     <title lang="pt">Conexão GloboNews - Ao Vivo</title>
   </programme>
   <programme start="20261216130000 -0300" stop="20261216160000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Estúdio i - Ao Vivo</title>
+    <title lang="pt">Estúdio I - Ao Vivo</title>
   </programme>
   <programme start="20261216160000 -0300" stop="20261216180000 -0300" channel="globonews.claro.br">
     <title lang="pt">GloboNews Mais - Ao Vivo</title>
   </programme>
   <programme start="20261216180000 -0300" stop="20261216200000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews Edição das 18h - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
   </programme>
   <programme start="20261216200000 -0300" stop="20261216220000 -0300" channel="globonews.claro.br">
-    <title lang="pt">GloboNews Em Pauta</title>
+    <title lang="pt">GloboNews Em Pauta - Ao Vivo</title>
   </programme>
-  <programme start="20261216220000 -0300" stop="20261216233000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal das Dez</title>
-  </programme>
-  <programme start="20261216233000 -0300" stop="20261217000000 -0300" channel="globonews.claro.br">
-    <title lang="pt">GloboNews Miriam Leitão</title>
+  <programme start="20261216220000 -0300" stop="20261217000000 -0300" channel="globonews.claro.br">
+    <title lang="pt">Jornal Das Dez - Ao Vivo</title>
   </programme>
   <programme start="20261217000000 -0300" stop="20261217010000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews Edição da Meia-noite - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Da Meia-Noite - Ao Vivo</title>
   </programme>
   <programme start="20261217010000 -0300" stop="20261217030000 -0300" channel="globonews.claro.br">
     <title lang="pt">GloboNews Em Pauta</title>
   </programme>
-  <programme start="20261217030000 -0300" stop="20261217033000 -0300" channel="globonews.claro.br">
-    <title lang="pt">GloboNews Miriam Leitão</title>
-  </programme>
-  <programme start="20261217033000 -0300" stop="20261217050000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal das Dez</title>
+  <programme start="20261217030000 -0300" stop="20261217050000 -0300" channel="globonews.claro.br">
+    <title lang="pt">Jornal Das Dez</title>
   </programme>
   <programme start="20261217050000 -0300" stop="20261217060000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (5h) - Ao Vivo</title>
   </programme>
   <programme start="20261217060000 -0300" stop="20261217063000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (6h) - Ao Vivo</title>
   </programme>
   <programme start="20261217063000 -0300" stop="20261217082500 -0300" channel="globonews.claro.br">
     <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
@@ -5161,19 +5155,19 @@
     <title lang="pt">Conexão GloboNews - Ao Vivo</title>
   </programme>
   <programme start="20261217130000 -0300" stop="20261217160000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Estúdio i - Ao Vivo</title>
+    <title lang="pt">Estúdio I - Ao Vivo</title>
   </programme>
   <programme start="20261217160000 -0300" stop="20261217180000 -0300" channel="globonews.claro.br">
     <title lang="pt">GloboNews Mais - Ao Vivo</title>
   </programme>
   <programme start="20261217180000 -0300" stop="20261217200000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal GloboNews Edição das 18h - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
   </programme>
   <programme start="20261217200000 -0300" stop="20261217220000 -0300" channel="globonews.claro.br">
-    <title lang="pt">GloboNews Em Pauta</title>
+    <title lang="pt">GloboNews Em Pauta - Ao Vivo</title>
   </programme>
   <programme start="20261217220000 -0300" stop="20261218000000 -0300" channel="globonews.claro.br">
-    <title lang="pt">Jornal das Dez</title>
+    <title lang="pt">Jornal Das Dez - Ao Vivo</title>
   </programme>
   <programme start="20261216005600 -0300" stop="20261216014400 -0300" channel="gnt.claro.br">
     <title lang="pt">Avisa Lá Que Eu Vou</title>
@@ -5659,7 +5653,7 @@
     <title lang="pt">A Vila</title>
   </programme>
   <programme start="20261217000300 -0300" stop="20261217003300 -0300" channel="multishow.claro.br">
-    <title lang="pt">Melhores Do Ano</title>
+    <title lang="pt">Festival de Verão Salvador 2026</title>
   </programme>
   <programme start="20261217003300 -0300" stop="20261217010100 -0300" channel="multishow.claro.br">
     <title lang="pt">Sessão Nostalgia - A Grande Família</title>
@@ -9898,7 +9892,7 @@
     <title lang="pt">Nosso Tempo</title>
   </programme>
   <programme start="20261216070000 -0300" stop="20261216071500 -0300" channel="record_news.claro.br">
-    <title lang="pt">Zapping</title>
+    <title lang="pt">Aldeia News</title>
   </programme>
   <programme start="20261216071500 -0300" stop="20261216073500 -0300" channel="record_news.claro.br">
     <title lang="pt">Visão e Negócios</title>
@@ -9910,18 +9904,15 @@
     <title lang="pt">Inovação e Negócios</title>
   </programme>
   <programme start="20261216083500 -0300" stop="20261216090000 -0300" channel="record_news.claro.br">
-    <title lang="pt">Hora News</title>
+    <title lang="pt">Zapping</title>
   </programme>
   <programme start="20261216090000 -0300" stop="20261216100000 -0300" channel="record_news.claro.br">
     <title lang="pt">Fala Brasil</title>
   </programme>
-  <programme start="20261216100000 -0300" stop="20261216113000 -0300" channel="record_news.claro.br">
+  <programme start="20261216100000 -0300" stop="20261216123000 -0300" channel="record_news.claro.br">
     <title lang="pt">Alerta Brasil</title>
   </programme>
-  <programme start="20261216113000 -0300" stop="20261216133000 -0300" channel="record_news.claro.br">
-    <title lang="pt">Hora News</title>
-  </programme>
-  <programme start="20261216133000 -0300" stop="20261216153000 -0300" channel="record_news.claro.br">
+  <programme start="20261216123000 -0300" stop="20261216153000 -0300" channel="record_news.claro.br">
     <title lang="pt">Conexão Record News</title>
   </programme>
   <programme start="20261216153000 -0300" stop="20261216161000 -0300" channel="record_news.claro.br">
@@ -9985,7 +9976,7 @@
     <title lang="pt">Nosso Tempo</title>
   </programme>
   <programme start="20261217070000 -0300" stop="20261217071500 -0300" channel="record_news.claro.br">
-    <title lang="pt">Zapping</title>
+    <title lang="pt">Aldeia News</title>
   </programme>
   <programme start="20261217071500 -0300" stop="20261217073500 -0300" channel="record_news.claro.br">
     <title lang="pt">Visão e Negócios</title>
@@ -9997,18 +9988,15 @@
     <title lang="pt">Inovação e Negócios</title>
   </programme>
   <programme start="20261217083500 -0300" stop="20261217090000 -0300" channel="record_news.claro.br">
-    <title lang="pt">Hora News</title>
+    <title lang="pt">Zapping</title>
   </programme>
   <programme start="20261217090000 -0300" stop="20261217100000 -0300" channel="record_news.claro.br">
     <title lang="pt">Fala Brasil</title>
   </programme>
-  <programme start="20261217100000 -0300" stop="20261217113000 -0300" channel="record_news.claro.br">
+  <programme start="20261217100000 -0300" stop="20261217123000 -0300" channel="record_news.claro.br">
     <title lang="pt">Alerta Brasil</title>
   </programme>
-  <programme start="20261217113000 -0300" stop="20261217133000 -0300" channel="record_news.claro.br">
-    <title lang="pt">Hora News</title>
-  </programme>
-  <programme start="20261217133000 -0300" stop="20261217153000 -0300" channel="record_news.claro.br">
+  <programme start="20261217123000 -0300" stop="20261217153000 -0300" channel="record_news.claro.br">
     <title lang="pt">Conexão Record News</title>
   </programme>
   <programme start="20261217153000 -0300" stop="20261217161000 -0300" channel="record_news.claro.br">
@@ -17491,7 +17479,7 @@
     <title lang="pt">Esquadrão do Mar Azul</title>
   </programme>
   <programme start="20261216130000 -0300" stop="20261216131500 -0300" channel="tv_ra_tim_bum.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216131500 -0300" stop="20261216132500 -0300" channel="tv_ra_tim_bum.claro.br">
     <title lang="pt">Patrulha do Futuro</title>
@@ -17563,7 +17551,7 @@
     <title lang="pt">A Arca do Ziraldo</title>
   </programme>
   <programme start="20261216182000 -0300" stop="20261216183500 -0300" channel="tv_ra_tim_bum.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216183500 -0300" stop="20261216184500 -0300" channel="tv_ra_tim_bum.claro.br">
     <title lang="pt">Musical Rá Tim Bum!</title>
@@ -17797,7 +17785,7 @@
     <title lang="pt">Esquadrão do Mar Azul</title>
   </programme>
   <programme start="20261217130000 -0300" stop="20261217131500 -0300" channel="tv_ra_tim_bum.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217131500 -0300" stop="20261217132500 -0300" channel="tv_ra_tim_bum.claro.br">
     <title lang="pt">Patrulha do Futuro</title>
@@ -17869,7 +17857,7 @@
     <title lang="pt">A Arca do Ziraldo</title>
   </programme>
   <programme start="20261217182000 -0300" stop="20261217183500 -0300" channel="tv_ra_tim_bum.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217183500 -0300" stop="20261217184500 -0300" channel="tv_ra_tim_bum.claro.br">
     <title lang="pt">Musical Rá Tim Bum!</title>
@@ -21078,70 +21066,94 @@
   <programme start="20261216055700 -0300" stop="20261216060000 -0300" channel="cinemax.claro.br">
     <title lang="pt">TNT Buzz</title>
   </programme>
-  <programme start="20261216060000 -0300" stop="20261216070900 -0300" channel="cinemax.claro.br">
-    <title lang="pt">Comando Final 3: Paradoxo</title>
+  <programme start="20261216060000 -0300" stop="20261216060900 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
   </programme>
-  <programme start="20261216070900 -0300" stop="20261216092100 -0300" channel="cinemax.claro.br">
+  <programme start="20261216060900 -0300" stop="20261216062000 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261216062000 -0300" stop="20261216070200 -0300" channel="cinemax.claro.br">
+    <title lang="pt">7 Dias no Inferno</title>
+  </programme>
+  <programme start="20261216070200 -0300" stop="20261216091400 -0300" channel="cinemax.claro.br">
     <title lang="pt">Anjos da Noite</title>
   </programme>
-  <programme start="20261216092100 -0300" stop="20261216105200 -0300" channel="cinemax.claro.br">
+  <programme start="20261216091400 -0300" stop="20261216104500 -0300" channel="cinemax.claro.br">
     <title lang="pt">A Torre Negra</title>
   </programme>
-  <programme start="20261216105200 -0300" stop="20261216133300 -0300" channel="cinemax.claro.br">
+  <programme start="20261216104500 -0300" stop="20261216132400 -0300" channel="cinemax.claro.br">
     <title lang="pt">Blade Runner 2049</title>
   </programme>
-  <programme start="20261216133300 -0300" stop="20261216160600 -0300" channel="cinemax.claro.br">
+  <programme start="20261216132400 -0300" stop="20261216155800 -0300" channel="cinemax.claro.br">
     <title lang="pt">Duna</title>
   </programme>
-  <programme start="20261216160600 -0300" stop="20261216181700 -0300" channel="cinemax.claro.br">
+  <programme start="20261216155800 -0300" stop="20261216181000 -0300" channel="cinemax.claro.br">
     <title lang="pt">Anjos da Noite</title>
   </programme>
-  <programme start="20261216181700 -0300" stop="20261216194700 -0300" channel="cinemax.claro.br">
+  <programme start="20261216181000 -0300" stop="20261216194500 -0300" channel="cinemax.claro.br">
     <title lang="pt">A Torre Negra</title>
   </programme>
-  <programme start="20261216194700 -0300" stop="20261216223000 -0300" channel="cinemax.claro.br">
+  <programme start="20261216194500 -0300" stop="20261216223000 -0300" channel="cinemax.claro.br">
     <title lang="pt">Blade Runner 2049</title>
   </programme>
-  <programme start="20261216223000 -0300" stop="20261217010200 -0300" channel="cinemax.claro.br">
+  <programme start="20261216223000 -0300" stop="20261217010700 -0300" channel="cinemax.claro.br">
     <title lang="pt">Duna</title>
   </programme>
-  <programme start="20261217010200 -0300" stop="20261217024400 -0300" channel="cinemax.claro.br">
+  <programme start="20261217010700 -0300" stop="20261217024800 -0300" channel="cinemax.claro.br">
     <title lang="pt">Na Mira do Perigo</title>
   </programme>
-  <programme start="20261217024400 -0300" stop="20261217045800 -0300" channel="cinemax.claro.br">
+  <programme start="20261217024800 -0300" stop="20261217050100 -0300" channel="cinemax.claro.br">
     <title lang="pt">Operação Corvo 2</title>
   </programme>
-  <programme start="20261217045800 -0300" stop="20261217060000 -0300" channel="cinemax.claro.br">
-    <title lang="pt">O Ataque dos Zumbis Bávaros</title>
+  <programme start="20261217050100 -0300" stop="20261217052800 -0300" channel="cinemax.claro.br">
+    <title lang="pt">A Novíssima Roupa do Imperador</title>
   </programme>
-  <programme start="20261217060000 -0300" stop="20261217073600 -0300" channel="cinemax.claro.br">
+  <programme start="20261217052800 -0300" stop="20261217054100 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217054100 -0300" stop="20261217055500 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217055500 -0300" stop="20261217060000 -0300" channel="cinemax.claro.br">
+    <title lang="pt">TNT Buzz</title>
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217060100 -0300" channel="cinemax.claro.br">
+    <title lang="pt">TNT Buzz</title>
+  </programme>
+  <programme start="20261217060100 -0300" stop="20261217061100 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217061100 -0300" stop="20261217074600 -0300" channel="cinemax.claro.br">
     <title lang="pt">Garoto Nota 10</title>
   </programme>
-  <programme start="20261217073600 -0300" stop="20261217090900 -0300" channel="cinemax.claro.br">
+  <programme start="20261217074600 -0300" stop="20261217090600 -0300" channel="cinemax.claro.br">
+    <title lang="pt">Hello Ladies - O Filme</title>
+  </programme>
+  <programme start="20261217090600 -0300" stop="20261217103800 -0300" channel="cinemax.claro.br">
     <title lang="pt">Phil Spector</title>
   </programme>
-  <programme start="20261217090900 -0300" stop="20261217105900 -0300" channel="cinemax.claro.br">
+  <programme start="20261217103800 -0300" stop="20261217123100 -0300" channel="cinemax.claro.br">
     <title lang="pt">Operação Secreta</title>
   </programme>
-  <programme start="20261217105900 -0300" stop="20261217123100 -0300" channel="cinemax.claro.br">
+  <programme start="20261217123100 -0300" stop="20261217140300 -0300" channel="cinemax.claro.br">
     <title lang="pt">Caça Implacável</title>
   </programme>
-  <programme start="20261217123100 -0300" stop="20261217143100 -0300" channel="cinemax.claro.br">
+  <programme start="20261217140300 -0300" stop="20261217153000 -0300" channel="cinemax.claro.br">
     <title lang="pt">Anaconda: A Maldição da Floresta</title>
   </programme>
-  <programme start="20261217143100 -0300" stop="20261217162800 -0300" channel="cinemax.claro.br">
+  <programme start="20261217153000 -0300" stop="20261217172800 -0300" channel="cinemax.claro.br">
     <title lang="pt">Magnatas do Crime</title>
   </programme>
-  <programme start="20261217162800 -0300" stop="20261217182700 -0300" channel="cinemax.claro.br">
+  <programme start="20261217172800 -0300" stop="20261217192800 -0300" channel="cinemax.claro.br">
     <title lang="pt">O Suspeito</title>
   </programme>
-  <programme start="20261217182700 -0300" stop="20261217200000 -0300" channel="cinemax.claro.br">
+  <programme start="20261217192800 -0300" stop="20261217210400 -0300" channel="cinemax.claro.br">
     <title lang="pt">Caça Implacável</title>
   </programme>
-  <programme start="20261217200000 -0300" stop="20261217223000 -0300" channel="cinemax.claro.br">
+  <programme start="20261217210400 -0300" stop="20261217223000 -0300" channel="cinemax.claro.br">
     <title lang="pt">Anaconda: A Maldição da Floresta</title>
   </programme>
-  <programme start="20261217223000 -0300" stop="20261218002700 -0300" channel="cinemax.claro.br">
+  <programme start="20261217223000 -0300" stop="20261218002900 -0300" channel="cinemax.claro.br">
     <title lang="pt">Magnatas do Crime</title>
   </programme>
   <programme start="20261216000000 -0300" stop="20261216010000 -0300" channel="prime_box_brazil.claro.br">
@@ -24111,13 +24123,13 @@
   <programme start="20261217230000 -0300" stop="20261218020000 -0300" channel="tv_pai_eterno.claro.br">
     <title lang="pt">Joias VIP</title>
   </programme>
-  <programme start="20261216003100 -0300" stop="20261216025100 -0300" channel="hbo_+.claro.br">
+  <programme start="20261216002000 -0300" stop="20261216023900 -0300" channel="hbo_+.claro.br">
     <title lang="pt">O Morro dos Ventos Uivantes</title>
   </programme>
-  <programme start="20261216025100 -0300" stop="20261216043600 -0300" channel="hbo_+.claro.br">
+  <programme start="20261216023900 -0300" stop="20261216042500 -0300" channel="hbo_+.claro.br">
     <title lang="pt">Amor à Distância</title>
   </programme>
-  <programme start="20261216043600 -0300" stop="20261216061100 -0300" channel="hbo_+.claro.br">
+  <programme start="20261216042500 -0300" stop="20261216061100 -0300" channel="hbo_+.claro.br">
     <title lang="pt">Hypnotic - Ameaça Invisível</title>
   </programme>
   <programme start="20261216061100 -0300" stop="20261216064600 -0300" channel="hbo_+.claro.br">
@@ -25434,41 +25446,59 @@
   <programme start="20261217230200 -0300" stop="20261218000100 -0300" channel="tv5_monde.claro.br">
     <title lang="pt">Il Était Une Voix - 100 Ans De Radio</title>
   </programme>
-  <programme start="20261216025000 -0300" stop="20261216055000 -0300" channel="combate.claro.br">
+  <programme start="20261216025000 -0300" stop="20261216052000 -0300" channel="combate.claro.br">
     <title lang="pt">Bare Knuckle 97</title>
   </programme>
-  <programme start="20261216055000 -0300" stop="20261216095000 -0300" channel="combate.claro.br">
+  <programme start="20261216052000 -0300" stop="20261216055000 -0300" channel="combate.claro.br">
+    <title lang="pt">De Corpo E Alma Ep. 1 - Equilíbrio Mental</title>
+  </programme>
+  <programme start="20261216055000 -0300" stop="20261216081000 -0300" channel="combate.claro.br">
     <title lang="pt">Volta Ao Mundo Bambas 12</title>
   </programme>
-  <programme start="20261216095000 -0300" stop="20261216135000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216081000 -0300" stop="20261216115000 -0300" channel="combate.claro.br">
+    <title lang="pt">Jungle Fight 157 - Mma World League - Santa Catarina</title>
   </programme>
-  <programme start="20261216135000 -0300" stop="20261216175000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216115000 -0300" stop="20261216150500 -0300" channel="combate.claro.br">
+    <title lang="pt">Oktagon 99</title>
   </programme>
-  <programme start="20261216175000 -0300" stop="20261216215000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216150500 -0300" stop="20261216160000 -0300" channel="combate.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.17</title>
   </programme>
-  <programme start="20261216215000 -0300" stop="20261217015000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216160000 -0300" stop="20261216170000 -0300" channel="combate.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.18</title>
   </programme>
-  <programme start="20261217015000 -0300" stop="20261217055000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216170000 -0300" stop="20261216180000 -0300" channel="combate.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.19</title>
   </programme>
-  <programme start="20261217055000 -0300" stop="20261217095000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216180000 -0300" stop="20261216194000 -0300" channel="combate.claro.br">
+    <title lang="pt">Power Slap 28</title>
   </programme>
-  <programme start="20261217095000 -0300" stop="20261217135000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216194000 -0300" stop="20261216220500 -0300" channel="combate.claro.br">
+    <title lang="pt">Bare Knuckle 97</title>
   </programme>
-  <programme start="20261217135000 -0300" stop="20261217175000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216220500 -0300" stop="20261216224000 -0300" channel="combate.claro.br">
+    <title lang="pt">De Corpo E Alma Ep. 1 - Equilíbrio Mental</title>
   </programme>
-  <programme start="20261217175000 -0300" stop="20261217215000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216224000 -0300" stop="20261217022000 -0300" channel="combate.claro.br">
+    <title lang="pt">Jungle Fight 157 - Mma World League - Santa Catarina</title>
   </programme>
-  <programme start="20261217215000 -0300" stop="20261218015000 -0300" channel="combate.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261217022000 -0300" stop="20261217040000 -0300" channel="combate.claro.br">
+    <title lang="pt">Finais - Tóqio,  Japão</title>
+  </programme>
+  <programme start="20261217040000 -0300" stop="20261217080000 -0300" channel="combate.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217080000 -0300" stop="20261217120000 -0300" channel="combate.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217120000 -0300" stop="20261217160000 -0300" channel="combate.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217160000 -0300" stop="20261217200000 -0300" channel="combate.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217200000 -0300" stop="20261218000000 -0300" channel="combate.claro.br">
+    <title lang="pt">Glory Collision 10</title>
   </programme>
   <programme start="20261216000000 -0300" stop="20261216060000 -0300" channel="canal_de_vendas_net.claro.br">
     <title lang="pt">Adquira Produtos CLARO com Desconto</title>
@@ -28702,7 +28732,7 @@
     <title lang="pt">Globo Esporte</title>
   </programme>
   <programme start="20261216124500 -0300" stop="20261216151000 -0300" channel="globo_hd_(eptv).claro.br">
-    <title lang="pt">Futebol 2026</title>
+    <title lang="pt">PSG x Mamelodi Sundowns - Ao Vivo</title>
   </programme>
   <programme start="20261216151000 -0300" stop="20261216162000 -0300" channel="globo_hd_(eptv).claro.br">
     <title lang="pt">Jornal Hoje</title>
@@ -29055,6 +29085,9 @@
   <programme start="20261217230000 -0300" stop="20261218000000 -0300" channel="rede_tv_hd.claro.br">
     <title lang="pt">Dinheiro Na Conta</title>
   </programme>
+  <programme start="20261216000000 -0300" stop="20261216003000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">SBT Repórter</title>
+  </programme>
   <programme start="20261216003000 -0300" stop="20261216013000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">The Noite com Danilo Gentili</title>
   </programme>
@@ -29064,22 +29097,28 @@
   <programme start="20261216020000 -0300" stop="20261216060000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">SBT Notícias</title>
   </programme>
-  <programme start="20261216060000 -0300" stop="20261216083000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216060000 -0300" stop="20261216070000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Se Liga Brasil</title>
+  </programme>
+  <programme start="20261216070000 -0300" stop="20261216083000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Se Liga Brasil</title>
   </programme>
   <programme start="20261216083000 -0300" stop="20261216104500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Primeiro Impacto</title>
   </programme>
-  <programme start="20261216104500 -0300" stop="20261216125000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216104500 -0300" stop="20261216124000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">VTV da Gente</title>
   </programme>
-  <programme start="20261216125000 -0300" stop="20261216133000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216124000 -0300" stop="20261216124500 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Primeiro Impacto</title>
+  </programme>
+  <programme start="20261216124500 -0300" stop="20261216125000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Chaves</title>
+  </programme>
+  <programme start="20261216125000 -0300" stop="20261216131500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">A Voz da População</title>
   </programme>
-  <programme start="20261216133000 -0300" stop="20261216133500 -0300" channel="sbt_hd_(vtv).claro.br">
-    <title lang="pt">Info - Alpha Xl</title>
-  </programme>
-  <programme start="20261216133500 -0300" stop="20261216134500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216131500 -0300" stop="20261216134500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Chaves</title>
   </programme>
   <programme start="20261216134500 -0300" stop="20261216143000 -0300" channel="sbt_hd_(vtv).claro.br">
@@ -29094,7 +29133,10 @@
   <programme start="20261216170000 -0300" stop="20261216181500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">O Que a Vida Me Roubou</title>
   </programme>
-  <programme start="20261216181500 -0300" stop="20261216194500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216181500 -0300" stop="20261216191500 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">SBT Cidades</title>
+  </programme>
+  <programme start="20261216191500 -0300" stop="20261216194500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">SBT Cidades</title>
   </programme>
   <programme start="20261216194500 -0300" stop="20261216204500 -0300" channel="sbt_hd_(vtv).claro.br">
@@ -29109,7 +29151,10 @@
   <programme start="20261216221500 -0300" stop="20261216234500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Programa do Ratinho</title>
   </programme>
-  <programme start="20261216234500 -0300" stop="20261217004500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261216234500 -0300" stop="20261217000000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">The Noite com Danilo Gentili</title>
+  </programme>
+  <programme start="20261217000000 -0300" stop="20261217004500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">The Noite com Danilo Gentili</title>
   </programme>
   <programme start="20261217004500 -0300" stop="20261217011500 -0300" channel="sbt_hd_(vtv).claro.br">
@@ -29118,22 +29163,28 @@
   <programme start="20261217011500 -0300" stop="20261217060000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">SBT Notícias</title>
   </programme>
-  <programme start="20261217060000 -0300" stop="20261217083000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217060000 -0300" stop="20261217070000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Se Liga Brasil</title>
+  </programme>
+  <programme start="20261217070000 -0300" stop="20261217083000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Se Liga Brasil</title>
   </programme>
   <programme start="20261217083000 -0300" stop="20261217104500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Primeiro Impacto</title>
   </programme>
-  <programme start="20261217104500 -0300" stop="20261217125000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217104500 -0300" stop="20261217124000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">VTV da Gente</title>
   </programme>
-  <programme start="20261217125000 -0300" stop="20261217133000 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217124000 -0300" stop="20261217124500 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Primeiro Impacto</title>
+  </programme>
+  <programme start="20261217124500 -0300" stop="20261217125000 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">Chaves</title>
+  </programme>
+  <programme start="20261217125000 -0300" stop="20261217131500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">A Voz da População</title>
   </programme>
-  <programme start="20261217133000 -0300" stop="20261217133500 -0300" channel="sbt_hd_(vtv).claro.br">
-    <title lang="pt">Info - Alpha Xl</title>
-  </programme>
-  <programme start="20261217133500 -0300" stop="20261217134500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217131500 -0300" stop="20261217134500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Chaves</title>
   </programme>
   <programme start="20261217134500 -0300" stop="20261217143000 -0300" channel="sbt_hd_(vtv).claro.br">
@@ -29148,7 +29199,10 @@
   <programme start="20261217170000 -0300" stop="20261217181500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">O Que a Vida Me Roubou</title>
   </programme>
-  <programme start="20261217181500 -0300" stop="20261217194500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217181500 -0300" stop="20261217191500 -0300" channel="sbt_hd_(vtv).claro.br">
+    <title lang="pt">SBT Cidades</title>
+  </programme>
+  <programme start="20261217191500 -0300" stop="20261217194500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">SBT Cidades</title>
   </programme>
   <programme start="20261217194500 -0300" stop="20261217204500 -0300" channel="sbt_hd_(vtv).claro.br">
@@ -29160,7 +29214,7 @@
   <programme start="20261217220000 -0300" stop="20261217231500 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">Programa do Ratinho</title>
   </programme>
-  <programme start="20261217231500 -0300" stop="20261218004500 -0300" channel="sbt_hd_(vtv).claro.br">
+  <programme start="20261217231500 -0300" stop="20261218000000 -0300" channel="sbt_hd_(vtv).claro.br">
     <title lang="pt">A Praça é Nossa</title>
   </programme>
   <programme start="20261216000000 -0300" stop="20261216012500 -0300" channel="futura_hd.claro.br">
@@ -30306,35 +30360,35 @@
   <programme start="20261217230000 -0300" stop="20261218000000 -0300" channel="e!_hd.claro.br">
     <title lang="pt">Ilha Do Amor</title>
   </programme>
-  <programme start="20261216001900 -0300" stop="20261216010700 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Bobby e Giada na Itália</title>
-  </programme>
-  <programme start="20261216010700 -0300" stop="20261216013100 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">O Favorito dos Chefs</title>
-  </programme>
-  <programme start="20261216013100 -0300" stop="20261216015500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Refeição em 30 Minutos</title>
-  </programme>
-  <programme start="20261216015500 -0300" stop="20261216023900 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216001800 -0300" stop="20261216010000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
   </programme>
-  <programme start="20261216023900 -0300" stop="20261216032300 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216010000 -0300" stop="20261216014200 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Corre, Compra e Cozinha</title>
   </programme>
-  <programme start="20261216032300 -0300" stop="20261216034500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216014200 -0300" stop="20261216020300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Em Busca do Taco Perfeito</title>
   </programme>
-  <programme start="20261216034500 -0300" stop="20261216040800 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216020300 -0300" stop="20261216022400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Cozinhando no Quintal com Michael Symon</title>
   </programme>
-  <programme start="20261216040800 -0300" stop="20261216045100 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216022400 -0300" stop="20261216030600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Bolo Perfeito: A Competição</title>
   </programme>
-  <programme start="20261216045100 -0300" stop="20261216053500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216030600 -0300" stop="20261216034800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Guerra dos Bolos</title>
   </programme>
-  <programme start="20261216053500 -0300" stop="20261216060000 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Refeição em 30 Minutos</title>
+  <programme start="20261216034800 -0300" stop="20261216043000 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
+  </programme>
+  <programme start="20261216043000 -0300" stop="20261216051200 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
+  </programme>
+  <programme start="20261216051200 -0300" stop="20261216053900 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Drinques Pelo Mundo</title>
+  </programme>
+  <programme start="20261216053900 -0300" stop="20261216060000 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Na Pegada dos Food Trucks</title>
   </programme>
   <programme start="20261216060000 -0300" stop="20261216064800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Chopped: Júnior</title>
@@ -30364,31 +30418,28 @@
     <title lang="pt">Receitas de Humor da Daphne</title>
   </programme>
   <programme start="20261216112100 -0300" stop="20261216114200 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Em Busca Do Bolo Perfeito</title>
+    <title lang="pt">Delícias da Miss Brown</title>
   </programme>
   <programme start="20261216114200 -0300" stop="20261216120300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Kitchen Boss</title>
   </programme>
-  <programme start="20261216120300 -0300" stop="20261216122400 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Deu Bolo! Com Buddy Valastro</title>
+  <programme start="20261216120300 -0300" stop="20261216124500 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Chopped - Doce Desafio</title>
   </programme>
-  <programme start="20261216122400 -0300" stop="20261216130600 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">A Guerra dos Cupcakes</title>
+  <programme start="20261216124500 -0300" stop="20261216130600 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Em Busca do Taco Perfeito</title>
   </programme>
-  <programme start="20261216130600 -0300" stop="20261216132700 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Duelo Com Bobby Flay</title>
-  </programme>
-  <programme start="20261216132700 -0300" stop="20261216134800 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Comidas de Praia com Katie Lee</title>
+  <programme start="20261216130600 -0300" stop="20261216134800 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Food Truck: A Grande Corrida</title>
   </programme>
   <programme start="20261216134800 -0300" stop="20261216143000 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Chef Alex Contra Todos</title>
+    <title lang="pt">Batalha do Churrasco: Flay vs Symon</title>
   </programme>
   <programme start="20261216143000 -0300" stop="20261216151200 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Guerra dos Cupcakes</title>
   </programme>
   <programme start="20261216151200 -0300" stop="20261216155400 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Show de Cozinha</title>
+    <title lang="pt">A Batalha dos Carrinhos</title>
   </programme>
   <programme start="20261216155400 -0300" stop="20261216163600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Confeiteiro Número 1 - A Competição</title>
@@ -30403,75 +30454,75 @@
     <title lang="pt">Chef Alex Contra Todos</title>
   </programme>
   <programme start="20261216184200 -0300" stop="20261216190300 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
+    <title lang="pt">Cozinha à la Fieri</title>
   </programme>
   <programme start="20261216190300 -0300" stop="20261216192400 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Sabores da Fazenda com Molly</title>
+    <title lang="pt">Cozinha à la Fieri</title>
   </programme>
   <programme start="20261216192400 -0300" stop="20261216194500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Receitas da Ayesha</title>
+    <title lang="pt">Brunch com Bobby</title>
   </programme>
-  <programme start="20261216194500 -0300" stop="20261216202700 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">The Kitchen: Qatar Special – World on a Plate</title>
-  </programme>
-  <programme start="20261216202700 -0300" stop="20261216210900 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">A Batalha dos Carrinhos</title>
-  </programme>
-  <programme start="20261216210900 -0300" stop="20261216215100 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Buddy Vs Duff: O Duelo</title>
-  </programme>
-  <programme start="20261216215100 -0300" stop="20261216221200 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Sabores da Itália</title>
-  </programme>
-  <programme start="20261216221200 -0300" stop="20261216223300 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Kitchen Boss</title>
-  </programme>
-  <programme start="20261216223300 -0300" stop="20261216225400 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Selena + Restaurante</title>
-  </programme>
-  <programme start="20261216225400 -0300" stop="20261216231500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Homem vs. Comida</title>
-  </programme>
-  <programme start="20261216231500 -0300" stop="20261216235700 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">A Guerra dos Cupcakes</title>
-  </programme>
-  <programme start="20261216235700 -0300" stop="20261217001500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Desafio no Grill</title>
-  </programme>
-  <programme start="20261217001500 -0300" stop="20261217004000 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Sabores da Itália</title>
-  </programme>
-  <programme start="20261217004000 -0300" stop="20261217013000 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">A Guerra dos Cupcakes</title>
-  </programme>
-  <programme start="20261217013000 -0300" stop="20261217015500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216194500 -0300" stop="20261216200600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da Fazenda com Molly</title>
   </programme>
-  <programme start="20261217015500 -0300" stop="20261217024200 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261216200600 -0300" stop="20261216204800 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Show de Cozinha</title>
+  </programme>
+  <programme start="20261216204800 -0300" stop="20261216213000 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
+  </programme>
+  <programme start="20261216213000 -0300" stop="20261216215100 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Selena + Restaurante</title>
+  </programme>
+  <programme start="20261216215100 -0300" stop="20261216221200 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Kitchen Boss</title>
+  </programme>
+  <programme start="20261216221200 -0300" stop="20261216223300 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Homem vs. Comida</title>
+  </programme>
+  <programme start="20261216223300 -0300" stop="20261216225400 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Sabores da Itália</title>
+  </programme>
+  <programme start="20261216225400 -0300" stop="20261216233600 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">A Guerra dos Cupcakes</title>
+  </programme>
+  <programme start="20261216233600 -0300" stop="20261216235700 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Sabores da Fazenda com Molly</title>
+  </programme>
+  <programme start="20261216235700 -0300" stop="20261217003900 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Desafio no Grill</title>
   </programme>
-  <programme start="20261217024200 -0300" stop="20261217032600 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217003900 -0300" stop="20261217012100 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">O Gênio da Confeitaria</title>
   </programme>
-  <programme start="20261217032600 -0300" stop="20261217041000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217012100 -0300" stop="20261217020300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Chef Alex Contra Todos</title>
   </programme>
-  <programme start="20261217041000 -0300" stop="20261217043200 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217020300 -0300" stop="20261217022400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Comidas de Praia com Katie Lee</title>
   </programme>
-  <programme start="20261217043200 -0300" stop="20261217051600 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217022400 -0300" stop="20261217030600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Bolo Perfeito: A Competição</title>
   </programme>
-  <programme start="20261217051600 -0300" stop="20261217060000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217030600 -0300" stop="20261217034800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Guerra dos Bolos</title>
   </programme>
-  <programme start="20261217060000 -0300" stop="20261217064400 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217034800 -0300" stop="20261217043000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Bobby Flay: Ameaça Tripla</title>
   </programme>
-  <programme start="20261217064400 -0300" stop="20261217072800 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217043000 -0300" stop="20261217051200 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
+  </programme>
+  <programme start="20261217051200 -0300" stop="20261217060000 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Drinques Pelo Mundo</title>
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217064800 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby Flay: Ameaça Tripla</title>
+  </programme>
+  <programme start="20261217064800 -0300" stop="20261217073000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Chef Alex Contra Todos</title>
   </programme>
-  <programme start="20261217072800 -0300" stop="20261217075000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217073000 -0300" stop="20261217075000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Cozinha à la Fieri</title>
   </programme>
   <programme start="20261217075000 -0300" stop="20261217081200 -0300" channel="food_network_hd.claro.br">
@@ -30480,107 +30531,122 @@
   <programme start="20261217081200 -0300" stop="20261217083400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Brunch com Bobby</title>
   </programme>
-  <programme start="20261217083400 -0300" stop="20261217085600 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217083400 -0300" stop="20261217085400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da Fazenda com Molly</title>
   </programme>
-  <programme start="20261217085600 -0300" stop="20261217094000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217085400 -0300" stop="20261217093600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Show de Cozinha</title>
   </programme>
-  <programme start="20261217094000 -0300" stop="20261217103000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217093600 -0300" stop="20261217101800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
   </programme>
-  <programme start="20261217103000 -0300" stop="20261217112000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217101800 -0300" stop="20261217110000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Chopped: O Desafio</title>
   </programme>
-  <programme start="20261217112000 -0300" stop="20261217114500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217110000 -0300" stop="20261217112100 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Delícias da Miss Brown</title>
   </programme>
-  <programme start="20261217114500 -0300" stop="20261217121000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217112100 -0300" stop="20261217114200 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Delícias da Fazenda</title>
   </programme>
-  <programme start="20261217121000 -0300" stop="20261217123500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217114200 -0300" stop="20261217120300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Guy Fieri Entre Amigos</title>
   </programme>
-  <programme start="20261217123500 -0300" stop="20261217130000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217120300 -0300" stop="20261217122400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Receitas Curiosas com Alton Brown</title>
   </programme>
-  <programme start="20261217130000 -0300" stop="20261217132500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217122400 -0300" stop="20261217124500 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da Fazenda com Molly</title>
   </programme>
-  <programme start="20261217132500 -0300" stop="20261217135000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217124500 -0300" stop="20261217130600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Na Pegada dos Food Trucks</title>
   </programme>
-  <programme start="20261217135000 -0300" stop="20261217141500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217130600 -0300" stop="20261217132700 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Fica, Vai Ter Duff!</title>
   </programme>
-  <programme start="20261217141500 -0300" stop="20261217144000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217132700 -0300" stop="20261217134800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
   </programme>
-  <programme start="20261217144000 -0300" stop="20261217150500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217134800 -0300" stop="20261217143000 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Batalha do Churrasco: Flay vs Symon</title>
+  </programme>
+  <programme start="20261217143000 -0300" stop="20261217145100 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Cake Boss</title>
   </programme>
-  <programme start="20261217150500 -0300" stop="20261217153000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217145100 -0300" stop="20261217151200 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Em Busca Do Bolo Perfeito</title>
   </programme>
-  <programme start="20261217153000 -0300" stop="20261217155500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217151200 -0300" stop="20261217153300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da América com Michael Symon</title>
   </programme>
-  <programme start="20261217155500 -0300" stop="20261217162000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217153300 -0300" stop="20261217155400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Deu Bolo! Com Buddy Valastro</title>
   </programme>
-  <programme start="20261217162000 -0300" stop="20261217171000 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Bobby e Sophie - Delícias à Beira-Mar</title>
+  <programme start="20261217155400 -0300" stop="20261217163600 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby e Giada na Itália</title>
   </programme>
-  <programme start="20261217171000 -0300" stop="20261217173500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">A Guerra dos Bolos</title>
+  <programme start="20261217163600 -0300" stop="20261217165700 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">O Favorito dos Chefs</title>
   </programme>
-  <programme start="20261217173500 -0300" stop="20261217180000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217165700 -0300" stop="20261217171800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Refeição em 30 Minutos</title>
   </programme>
-  <programme start="20261217180000 -0300" stop="20261217185000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217171800 -0300" stop="20261217180000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">A Disputa dos Confeiteiros: Primavera</title>
   </programme>
-  <programme start="20261217185000 -0300" stop="20261217194000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217180000 -0300" stop="20261217184200 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Chopped: O Desafio</title>
   </programme>
-  <programme start="20261217194000 -0300" stop="20261217200500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217184200 -0300" stop="20261217190300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Delícias da Miss Brown</title>
   </programme>
-  <programme start="20261217200500 -0300" stop="20261217203000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217190300 -0300" stop="20261217192400 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Delícias da Fazenda</title>
   </programme>
-  <programme start="20261217203000 -0300" stop="20261217205500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217192400 -0300" stop="20261217194500 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Guy Fieri Entre Amigos</title>
   </programme>
-  <programme start="20261217205500 -0300" stop="20261217212000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217194500 -0300" stop="20261217200600 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Receitas Curiosas com Alton Brown</title>
   </programme>
-  <programme start="20261217212000 -0300" stop="20261217214500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217200600 -0300" stop="20261217202700 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da Fazenda com Molly</title>
   </programme>
-  <programme start="20261217214500 -0300" stop="20261217221000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217202700 -0300" stop="20261217204800 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Na Pegada dos Food Trucks</title>
   </programme>
-  <programme start="20261217221000 -0300" stop="20261217223500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217204800 -0300" stop="20261217210900 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Fica, Vai Ter Duff!</title>
   </programme>
-  <programme start="20261217223500 -0300" stop="20261217230000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217210900 -0300" stop="20261217213000 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Lanchonetes Clássicas com Guy Fieri</title>
   </programme>
-  <programme start="20261217230000 -0300" stop="20261217232500 -0300" channel="food_network_hd.claro.br">
-    <title lang="pt">Cake Boss</title>
-  </programme>
-  <programme start="20261217232500 -0300" stop="20261217235000 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217213000 -0300" stop="20261217215100 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Em Busca Do Bolo Perfeito</title>
   </programme>
-  <programme start="20261217235000 -0300" stop="20261218001500 -0300" channel="food_network_hd.claro.br">
+  <programme start="20261217215100 -0300" stop="20261217221200 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Cake Boss</title>
+  </programme>
+  <programme start="20261217221200 -0300" stop="20261217223300 -0300" channel="food_network_hd.claro.br">
     <title lang="pt">Sabores da América com Michael Symon</title>
   </programme>
+  <programme start="20261217223300 -0300" stop="20261217225400 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Deu Bolo! Com Buddy Valastro</title>
+  </programme>
+  <programme start="20261217225400 -0300" stop="20261217233600 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Bobby e Giada na Itália</title>
+  </programme>
+  <programme start="20261217233600 -0300" stop="20261217235700 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">O Favorito dos Chefs</title>
+  </programme>
+  <programme start="20261217235700 -0300" stop="20261218001800 -0300" channel="food_network_hd.claro.br">
+    <title lang="pt">Refeição em 30 Minutos</title>
+  </programme>
   <programme start="20261216010000 -0300" stop="20261216030000 -0300" channel="sportv_2_hd_.claro.br">
-    <title lang="pt">VT - Sir Sicoma Monini Perugia x Cruzeiro</title>
+    <title lang="pt">VT - Londrina x Mackenzie</title>
   </programme>
   <programme start="20261216030000 -0300" stop="20261216050000 -0300" channel="sportv_2_hd_.claro.br">
-    <title lang="pt">VT - Londrina x Mackenzie</title>
+    <title lang="pt">VT - Campinas x Ziraat Bankart</title>
   </programme>
   <programme start="20261216050000 -0300" stop="20261216070000 -0300" channel="sportv_2_hd_.claro.br">
     <title lang="pt">VT - Campinas x Ziraat Bankart</title>
@@ -31141,7 +31207,7 @@
     <title lang="pt">A Vila</title>
   </programme>
   <programme start="20261217000300 -0300" stop="20261217003300 -0300" channel="multishow_hd_.claro.br">
-    <title lang="pt">Melhores Do Ano</title>
+    <title lang="pt">Festival de Verão Salvador 2026</title>
   </programme>
   <programme start="20261217003300 -0300" stop="20261217010100 -0300" channel="multishow_hd_.claro.br">
     <title lang="pt">Sessão Nostalgia - A Grande Família</title>
@@ -31405,7 +31471,7 @@
     <title lang="pt">Jornal GloboNews (5h) - Ao Vivo</title>
   </programme>
   <programme start="20261216060000 -0300" stop="20261216063000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (6h) - Ao Vivo</title>
   </programme>
   <programme start="20261216063000 -0300" stop="20261216082500 -0300" channel="globonews_hd_.claro.br">
     <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
@@ -31417,40 +31483,34 @@
     <title lang="pt">Conexão GloboNews - Ao Vivo</title>
   </programme>
   <programme start="20261216130000 -0300" stop="20261216160000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Estúdio i - Ao Vivo</title>
+    <title lang="pt">Estúdio I - Ao Vivo</title>
   </programme>
   <programme start="20261216160000 -0300" stop="20261216180000 -0300" channel="globonews_hd_.claro.br">
     <title lang="pt">GloboNews Mais - Ao Vivo</title>
   </programme>
   <programme start="20261216180000 -0300" stop="20261216200000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews Edição das 18h - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
   </programme>
   <programme start="20261216200000 -0300" stop="20261216220000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">GloboNews Em Pauta</title>
+    <title lang="pt">GloboNews Em Pauta - Ao Vivo</title>
   </programme>
-  <programme start="20261216220000 -0300" stop="20261216233000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal das Dez</title>
-  </programme>
-  <programme start="20261216233000 -0300" stop="20261217000000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">GloboNews Miriam Leitão</title>
+  <programme start="20261216220000 -0300" stop="20261217000000 -0300" channel="globonews_hd_.claro.br">
+    <title lang="pt">Jornal Das Dez - Ao Vivo</title>
   </programme>
   <programme start="20261217000000 -0300" stop="20261217010000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews Edição da Meia-noite - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Da Meia-Noite - Ao Vivo</title>
   </programme>
   <programme start="20261217010000 -0300" stop="20261217030000 -0300" channel="globonews_hd_.claro.br">
     <title lang="pt">GloboNews Em Pauta</title>
   </programme>
-  <programme start="20261217030000 -0300" stop="20261217033000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">GloboNews Miriam Leitão</title>
-  </programme>
-  <programme start="20261217033000 -0300" stop="20261217050000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal das Dez</title>
+  <programme start="20261217030000 -0300" stop="20261217050000 -0300" channel="globonews_hd_.claro.br">
+    <title lang="pt">Jornal Das Dez</title>
   </programme>
   <programme start="20261217050000 -0300" stop="20261217060000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (5h) - Ao Vivo</title>
   </programme>
   <programme start="20261217060000 -0300" stop="20261217063000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews (6h) - Ao Vivo</title>
   </programme>
   <programme start="20261217063000 -0300" stop="20261217082500 -0300" channel="globonews_hd_.claro.br">
     <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
@@ -31462,19 +31522,19 @@
     <title lang="pt">Conexão GloboNews - Ao Vivo</title>
   </programme>
   <programme start="20261217130000 -0300" stop="20261217160000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Estúdio i - Ao Vivo</title>
+    <title lang="pt">Estúdio I - Ao Vivo</title>
   </programme>
   <programme start="20261217160000 -0300" stop="20261217180000 -0300" channel="globonews_hd_.claro.br">
     <title lang="pt">GloboNews Mais - Ao Vivo</title>
   </programme>
   <programme start="20261217180000 -0300" stop="20261217200000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal GloboNews Edição das 18h - Ao Vivo</title>
+    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
   </programme>
   <programme start="20261217200000 -0300" stop="20261217220000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">GloboNews Em Pauta</title>
+    <title lang="pt">GloboNews Em Pauta - Ao Vivo</title>
   </programme>
   <programme start="20261217220000 -0300" stop="20261218000000 -0300" channel="globonews_hd_.claro.br">
-    <title lang="pt">Jornal das Dez</title>
+    <title lang="pt">Jornal Das Dez - Ao Vivo</title>
   </programme>
   <programme start="20261216004000 -0300" stop="20261216012300 -0300" channel="viva_hd.claro.br">
     <title lang="pt">O Profeta</title>
@@ -40327,7 +40387,7 @@
     <title lang="pt">Esquadrão do Mar Azul</title>
   </programme>
   <programme start="20261216130000 -0300" stop="20261216131500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216131500 -0300" stop="20261216132500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
     <title lang="pt">Patrulha do Futuro</title>
@@ -40399,7 +40459,7 @@
     <title lang="pt">A Arca do Ziraldo</title>
   </programme>
   <programme start="20261216182000 -0300" stop="20261216183500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261216183500 -0300" stop="20261216184500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
     <title lang="pt">Musical Rá Tim Bum!</title>
@@ -40633,7 +40693,7 @@
     <title lang="pt">Esquadrão do Mar Azul</title>
   </programme>
   <programme start="20261217130000 -0300" stop="20261217131500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217131500 -0300" stop="20261217132500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
     <title lang="pt">Patrulha do Futuro</title>
@@ -40705,7 +40765,7 @@
     <title lang="pt">A Arca do Ziraldo</title>
   </programme>
   <programme start="20261217182000 -0300" stop="20261217183500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
-    <title lang="pt">Playpolis - A Primeira Brincadeira</title>
+    <title lang="pt">Playpolis</title>
   </programme>
   <programme start="20261217183500 -0300" stop="20261217184500 -0300" channel="tv_ra_tim_bum_hd_.claro.br">
     <title lang="pt">Musical Rá Tim Bum!</title>
@@ -45279,70 +45339,94 @@
   <programme start="20261216055700 -0300" stop="20261216060000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">TNT Buzz</title>
   </programme>
-  <programme start="20261216060000 -0300" stop="20261216070900 -0300" channel="cinemax_hd_.claro.br">
-    <title lang="pt">Comando Final 3: Paradoxo</title>
+  <programme start="20261216060000 -0300" stop="20261216060900 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
   </programme>
-  <programme start="20261216070900 -0300" stop="20261216092100 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216060900 -0300" stop="20261216062000 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261216062000 -0300" stop="20261216070200 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">7 Dias no Inferno</title>
+  </programme>
+  <programme start="20261216070200 -0300" stop="20261216091400 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Anjos da Noite</title>
   </programme>
-  <programme start="20261216092100 -0300" stop="20261216105200 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216091400 -0300" stop="20261216104500 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">A Torre Negra</title>
   </programme>
-  <programme start="20261216105200 -0300" stop="20261216133300 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216104500 -0300" stop="20261216132400 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Blade Runner 2049</title>
   </programme>
-  <programme start="20261216133300 -0300" stop="20261216160600 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216132400 -0300" stop="20261216155800 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Duna</title>
   </programme>
-  <programme start="20261216160600 -0300" stop="20261216181700 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216155800 -0300" stop="20261216181000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Anjos da Noite</title>
   </programme>
-  <programme start="20261216181700 -0300" stop="20261216194700 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216181000 -0300" stop="20261216194500 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">A Torre Negra</title>
   </programme>
-  <programme start="20261216194700 -0300" stop="20261216223000 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216194500 -0300" stop="20261216223000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Blade Runner 2049</title>
   </programme>
-  <programme start="20261216223000 -0300" stop="20261217010200 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261216223000 -0300" stop="20261217010700 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Duna</title>
   </programme>
-  <programme start="20261217010200 -0300" stop="20261217024400 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217010700 -0300" stop="20261217024800 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Na Mira do Perigo</title>
   </programme>
-  <programme start="20261217024400 -0300" stop="20261217045800 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217024800 -0300" stop="20261217050100 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Operação Corvo 2</title>
   </programme>
-  <programme start="20261217045800 -0300" stop="20261217060000 -0300" channel="cinemax_hd_.claro.br">
-    <title lang="pt">O Ataque dos Zumbis Bávaros</title>
+  <programme start="20261217050100 -0300" stop="20261217052800 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">A Novíssima Roupa do Imperador</title>
   </programme>
-  <programme start="20261217060000 -0300" stop="20261217073600 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217052800 -0300" stop="20261217054100 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217054100 -0300" stop="20261217055500 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217055500 -0300" stop="20261217060000 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">TNT Buzz</title>
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217060100 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">TNT Buzz</title>
+  </programme>
+  <programme start="20261217060100 -0300" stop="20261217061100 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hollywood One On One 2026</title>
+  </programme>
+  <programme start="20261217061100 -0300" stop="20261217074600 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Garoto Nota 10</title>
   </programme>
-  <programme start="20261217073600 -0300" stop="20261217090900 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217074600 -0300" stop="20261217090600 -0300" channel="cinemax_hd_.claro.br">
+    <title lang="pt">Hello Ladies - O Filme</title>
+  </programme>
+  <programme start="20261217090600 -0300" stop="20261217103800 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Phil Spector</title>
   </programme>
-  <programme start="20261217090900 -0300" stop="20261217105900 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217103800 -0300" stop="20261217123100 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Operação Secreta</title>
   </programme>
-  <programme start="20261217105900 -0300" stop="20261217123100 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217123100 -0300" stop="20261217140300 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Caça Implacável</title>
   </programme>
-  <programme start="20261217123100 -0300" stop="20261217143100 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217140300 -0300" stop="20261217153000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Anaconda: A Maldição da Floresta</title>
   </programme>
-  <programme start="20261217143100 -0300" stop="20261217162800 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217153000 -0300" stop="20261217172800 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Magnatas do Crime</title>
   </programme>
-  <programme start="20261217162800 -0300" stop="20261217182700 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217172800 -0300" stop="20261217192800 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">O Suspeito</title>
   </programme>
-  <programme start="20261217182700 -0300" stop="20261217200000 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217192800 -0300" stop="20261217210400 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Caça Implacável</title>
   </programme>
-  <programme start="20261217200000 -0300" stop="20261217223000 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217210400 -0300" stop="20261217223000 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Anaconda: A Maldição da Floresta</title>
   </programme>
-  <programme start="20261217223000 -0300" stop="20261218002700 -0300" channel="cinemax_hd_.claro.br">
+  <programme start="20261217223000 -0300" stop="20261218002900 -0300" channel="cinemax_hd_.claro.br">
     <title lang="pt">Magnatas do Crime</title>
   </programme>
   <programme start="20261216003000 -0300" stop="20261216021000 -0300" channel="canal_brasil_hd_.claro.br">
@@ -47025,13 +47109,13 @@
   <programme start="20261217220000 -0300" stop="20261218003000 -0300" channel="telecine_premium_hd_.claro.br">
     <title lang="pt">Jurassic World: Domínio</title>
   </programme>
-  <programme start="20261216003100 -0300" stop="20261216025100 -0300" channel="hbo_hd_.claro.br">
+  <programme start="20261216002000 -0300" stop="20261216023900 -0300" channel="hbo_hd_.claro.br">
     <title lang="pt">O Morro dos Ventos Uivantes</title>
   </programme>
-  <programme start="20261216025100 -0300" stop="20261216043600 -0300" channel="hbo_hd_.claro.br">
+  <programme start="20261216023900 -0300" stop="20261216042500 -0300" channel="hbo_hd_.claro.br">
     <title lang="pt">Amor à Distância</title>
   </programme>
-  <programme start="20261216043600 -0300" stop="20261216061100 -0300" channel="hbo_hd_.claro.br">
+  <programme start="20261216042500 -0300" stop="20261216061100 -0300" channel="hbo_hd_.claro.br">
     <title lang="pt">Hypnotic - Ameaça Invisível</title>
   </programme>
   <programme start="20261216061100 -0300" stop="20261216064600 -0300" channel="hbo_hd_.claro.br">
@@ -48123,10 +48207,10 @@
   <programme start="20261217234000 -0300" stop="20261218012200 -0300" channel="hbo_xtreme_hd.claro.br">
     <title lang="pt">Fúria de Titãs 2</title>
   </programme>
-  <programme start="20261216020600 -0300" stop="20261216035600 -0300" channel="hbo_mundi_hd.claro.br">
+  <programme start="20261216020400 -0300" stop="20261216035500 -0300" channel="hbo_mundi_hd.claro.br">
     <title lang="pt">Vida Privada</title>
   </programme>
-  <programme start="20261216035600 -0300" stop="20261216060100 -0300" channel="hbo_mundi_hd.claro.br">
+  <programme start="20261216035500 -0300" stop="20261216060100 -0300" channel="hbo_mundi_hd.claro.br">
     <title lang="pt">Apostas &amp; Segredos</title>
   </programme>
   <programme start="20261216060100 -0300" stop="20261216073100 -0300" channel="hbo_mundi_hd.claro.br">
@@ -48636,41 +48720,59 @@
   <programme start="20261217233000 -0300" stop="20261218030000 -0300" channel="tv_aparecida_(espelho).claro.br">
     <title lang="pt">Medalhão.com</title>
   </programme>
-  <programme start="20261216025000 -0300" stop="20261216055000 -0300" channel="combate_hd.claro.br">
+  <programme start="20261216025000 -0300" stop="20261216052000 -0300" channel="combate_hd.claro.br">
     <title lang="pt">Bare Knuckle 97</title>
   </programme>
-  <programme start="20261216055000 -0300" stop="20261216095000 -0300" channel="combate_hd.claro.br">
+  <programme start="20261216052000 -0300" stop="20261216055000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">De Corpo E Alma Ep. 1 - Equilíbrio Mental</title>
+  </programme>
+  <programme start="20261216055000 -0300" stop="20261216081000 -0300" channel="combate_hd.claro.br">
     <title lang="pt">Volta Ao Mundo Bambas 12</title>
   </programme>
-  <programme start="20261216095000 -0300" stop="20261216135000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216081000 -0300" stop="20261216115000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Jungle Fight 157 - Mma World League - Santa Catarina</title>
   </programme>
-  <programme start="20261216135000 -0300" stop="20261216175000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216115000 -0300" stop="20261216150500 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Oktagon 99</title>
   </programme>
-  <programme start="20261216175000 -0300" stop="20261216215000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216150500 -0300" stop="20261216160000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.17</title>
   </programme>
-  <programme start="20261216215000 -0300" stop="20261217015000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216160000 -0300" stop="20261216170000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.18</title>
   </programme>
-  <programme start="20261217015000 -0300" stop="20261217055000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216170000 -0300" stop="20261216180000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Mundo Da Luta - Ep.19</title>
   </programme>
-  <programme start="20261217055000 -0300" stop="20261217095000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216180000 -0300" stop="20261216194000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Power Slap 28</title>
   </programme>
-  <programme start="20261217095000 -0300" stop="20261217135000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216194000 -0300" stop="20261216220500 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Bare Knuckle 97</title>
   </programme>
-  <programme start="20261217135000 -0300" stop="20261217175000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216220500 -0300" stop="20261216224000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">De Corpo E Alma Ep. 1 - Equilíbrio Mental</title>
   </programme>
-  <programme start="20261217175000 -0300" stop="20261217215000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261216224000 -0300" stop="20261217022000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Jungle Fight 157 - Mma World League - Santa Catarina</title>
   </programme>
-  <programme start="20261217215000 -0300" stop="20261218015000 -0300" channel="combate_hd.claro.br">
-    <title lang="pt">Volta Ao Mundo Bambas 12</title>
+  <programme start="20261217022000 -0300" stop="20261217040000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Finais - Tóqio,  Japão</title>
+  </programme>
+  <programme start="20261217040000 -0300" stop="20261217080000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217080000 -0300" stop="20261217120000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217120000 -0300" stop="20261217160000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217160000 -0300" stop="20261217200000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Glory Collision 10</title>
+  </programme>
+  <programme start="20261217200000 -0300" stop="20261218000000 -0300" channel="combate_hd.claro.br">
+    <title lang="pt">Glory Collision 10</title>
   </programme>
   <programme start="20261216000000 -0300" stop="20261216020000 -0300" channel="premiere_hd_2.claro.br">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
